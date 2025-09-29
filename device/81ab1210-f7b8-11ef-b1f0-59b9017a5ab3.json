@@ -1,0 +1,135 @@
+{
+  "entityType" : "DEVICE",
+  "entity" : {
+    "additionalInfo" : {
+      "lastConnectedGateway" : "df5b1d90-f7b0-11ef-b1f0-59b9017a5ab3"
+    },
+    "customerId" : {
+      "entityType" : "CUSTOMER",
+      "id" : "0dcb1c10-f794-11ef-98d3-970a03318b0b"
+    },
+    "deviceData" : {
+      "configuration" : {
+        "type" : "DEFAULT"
+      },
+      "transportConfiguration" : {
+        "type" : "DEFAULT"
+      }
+    },
+    "deviceProfileId" : {
+      "entityType" : "DEVICE_PROFILE",
+      "id" : "3899e710-f7bb-11ef-b1f0-59b9017a5ab3"
+    },
+    "externalId" : null,
+    "firmwareId" : null,
+    "id" : {
+      "entityType" : "DEVICE",
+      "id" : "81ab1210-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "label" : "04.Input",
+    "name" : "PD_Input",
+    "softwareId" : null,
+    "type" : "OPC_ECU_PD_IN"
+  },
+  "credentials" : {
+    "credentialsId" : "C5anMzNqm4OOilbFEHoY",
+    "credentialsType" : "ACCESS_TOKEN",
+    "credentialsValue" : null
+  },
+  "relations" : [ {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "c15ad330-fa99-11ef-b44b-ab91aca17cf4"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "81ab1210-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 16029
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "df5b1d90-f7b0-11ef-b1f0-59b9017a5ab3"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "81ab1210-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 53
+  } ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ {
+      "booleanValue" : false,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "active",
+      "lastUpdateTs" : 1743260665997,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "inactivityAlarmTime",
+      "lastUpdateTs" : 1743260665997,
+      "longValue" : 1743260665997,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastActivityTime",
+      "lastUpdateTs" : 1743260032327,
+      "longValue" : 1743260031173,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastConnectTime",
+      "lastUpdateTs" : 1743259429850,
+      "longValue" : 1743259429850,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastDisconnectTime",
+      "lastUpdateTs" : 1743260031188,
+      "longValue" : 1743260031188,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "type",
+      "lastUpdateTs" : 1741685506085,
+      "longValue" : null,
+      "strValue" : "OPC_ECU_PD_IN"
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : 0.12,
+      "jsonValue" : null,
+      "key" : "xPos",
+      "lastUpdateTs" : 1741684554352,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : 0.45,
+      "jsonValue" : null,
+      "key" : "yPos",
+      "lastUpdateTs" : 1741836147321,
+      "longValue" : null,
+      "strValue" : null
+    } ],
+    "SHARED_SCOPE" : [ ]
+  },
+  "calculatedFields" : [ ]
+}

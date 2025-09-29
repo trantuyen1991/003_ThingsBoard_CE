@@ -1,0 +1,98 @@
+{
+  "entityType" : "DEVICE",
+  "entity" : {
+    "additionalInfo" : {
+      "lastConnectedGateway" : "df5b1d90-f7b0-11ef-b1f0-59b9017a5ab3"
+    },
+    "customerId" : {
+      "entityType" : "CUSTOMER",
+      "id" : "0dcb1c10-f794-11ef-98d3-970a03318b0b"
+    },
+    "deviceData" : {
+      "configuration" : {
+        "type" : "DEFAULT"
+      },
+      "transportConfiguration" : {
+        "type" : "DEFAULT"
+      }
+    },
+    "deviceProfileId" : {
+      "entityType" : "DEVICE_PROFILE",
+      "id" : "bf10f7c0-f7bb-11ef-b1f0-59b9017a5ab3"
+    },
+    "externalId" : null,
+    "firmwareId" : null,
+    "id" : {
+      "entityType" : "DEVICE",
+      "id" : "801f41f0-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "label" : null,
+    "name" : "OPC_ECU_Z",
+    "softwareId" : null,
+    "type" : "OPC_ECU_Z"
+  },
+  "credentials" : {
+    "credentialsId" : "XoBWWLwvKQMs5SGqR4KH",
+    "credentialsType" : "ACCESS_TOKEN",
+    "credentialsValue" : null
+  },
+  "relations" : [ {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "df5b1d90-f7b0-11ef-b1f0-59b9017a5ab3"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "801f41f0-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 47
+  } ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ {
+      "booleanValue" : false,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "active",
+      "lastUpdateTs" : 1743259885991,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "inactivityAlarmTime",
+      "lastUpdateTs" : 1743259885991,
+      "longValue" : 1743259885991,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastActivityTime",
+      "lastUpdateTs" : 1743259249337,
+      "longValue" : 1743259246320,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastConnectTime",
+      "lastUpdateTs" : 1743258373328,
+      "longValue" : 1743258373328,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastDisconnectTime",
+      "lastUpdateTs" : 1743259246326,
+      "longValue" : 1743259246326,
+      "strValue" : null
+    } ],
+    "SHARED_SCOPE" : [ ]
+  },
+  "calculatedFields" : [ ]
+}

@@ -1,0 +1,98 @@
+{
+  "entityType" : "DEVICE",
+  "entity" : {
+    "additionalInfo" : {
+      "lastConnectedGateway" : "df5b1d90-f7b0-11ef-b1f0-59b9017a5ab3"
+    },
+    "customerId" : {
+      "entityType" : "CUSTOMER",
+      "id" : "0dcb1c10-f794-11ef-98d3-970a03318b0b"
+    },
+    "deviceData" : {
+      "configuration" : {
+        "type" : "DEFAULT"
+      },
+      "transportConfiguration" : {
+        "type" : "DEFAULT"
+      }
+    },
+    "deviceProfileId" : {
+      "entityType" : "DEVICE_PROFILE",
+      "id" : "9c5bc660-f7bb-11ef-b1f0-59b9017a5ab3"
+    },
+    "externalId" : null,
+    "firmwareId" : null,
+    "id" : {
+      "entityType" : "DEVICE",
+      "id" : "804e4130-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "label" : "Gripper Machine",
+    "name" : "Gripper Common",
+    "softwareId" : null,
+    "type" : "OPC_ECU_GP_COM"
+  },
+  "credentials" : {
+    "credentialsId" : "3y7Stf7Lb3rmpSF85K0s",
+    "credentialsType" : "ACCESS_TOKEN",
+    "credentialsValue" : null
+  },
+  "relations" : [ {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "df5b1d90-f7b0-11ef-b1f0-59b9017a5ab3"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "804e4130-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 48
+  } ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ {
+      "booleanValue" : false,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "active",
+      "lastUpdateTs" : 1743260725999,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "inactivityAlarmTime",
+      "lastUpdateTs" : 1743260725999,
+      "longValue" : 1743260725999,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastActivityTime",
+      "lastUpdateTs" : 1743260077326,
+      "longValue" : 1743260076175,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastConnectTime",
+      "lastUpdateTs" : 1743259450045,
+      "longValue" : 1743259450045,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastDisconnectTime",
+      "lastUpdateTs" : 1743260076188,
+      "longValue" : 1743260076188,
+      "strValue" : null
+    } ],
+    "SHARED_SCOPE" : [ ]
+  },
+  "calculatedFields" : [ ]
+}

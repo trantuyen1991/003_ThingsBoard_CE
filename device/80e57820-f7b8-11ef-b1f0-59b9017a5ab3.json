@@ -1,0 +1,135 @@
+{
+  "entityType" : "DEVICE",
+  "entity" : {
+    "additionalInfo" : {
+      "lastConnectedGateway" : "df5b1d90-f7b0-11ef-b1f0-59b9017a5ab3"
+    },
+    "customerId" : {
+      "entityType" : "CUSTOMER",
+      "id" : "0dcb1c10-f794-11ef-98d3-970a03318b0b"
+    },
+    "deviceData" : {
+      "configuration" : {
+        "type" : "DEFAULT"
+      },
+      "transportConfiguration" : {
+        "type" : "DEFAULT"
+      }
+    },
+    "deviceProfileId" : {
+      "entityType" : "DEVICE_PROFILE",
+      "id" : "7c3ef320-f7bb-11ef-b1f0-59b9017a5ab3"
+    },
+    "externalId" : null,
+    "firmwareId" : null,
+    "id" : {
+      "entityType" : "DEVICE",
+      "id" : "80e57820-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "label" : "01.Pallet Conveyor",
+    "name" : "Pallet Conveyor",
+    "softwareId" : null,
+    "type" : "OPC_ECU_ATV320"
+  },
+  "credentials" : {
+    "credentialsId" : "xVtYWbxVE8Ma2hB10Wv9",
+    "credentialsType" : "ACCESS_TOKEN",
+    "credentialsValue" : null
+  },
+  "relations" : [ {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "c15ad330-fa99-11ef-b44b-ab91aca17cf4"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "80e57820-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 16028
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "df5b1d90-f7b0-11ef-b1f0-59b9017a5ab3"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "80e57820-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 50
+  } ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ {
+      "booleanValue" : false,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "active",
+      "lastUpdateTs" : 1743259825991,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "inactivityAlarmTime",
+      "lastUpdateTs" : 1743259825991,
+      "longValue" : 1743259825989,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastActivityTime",
+      "lastUpdateTs" : 1743259180320,
+      "longValue" : 1743259177320,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastConnectTime",
+      "lastUpdateTs" : 1743258382022,
+      "longValue" : 1743258382022,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastDisconnectTime",
+      "lastUpdateTs" : 1743259177335,
+      "longValue" : 1743259177335,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "type",
+      "lastUpdateTs" : 1741685575574,
+      "longValue" : null,
+      "strValue" : "OPC_ECU_ATV320"
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : 0.7,
+      "jsonValue" : null,
+      "key" : "xPos",
+      "lastUpdateTs" : 1741836060552,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : 0.85,
+      "jsonValue" : null,
+      "key" : "yPos",
+      "lastUpdateTs" : 1741836064354,
+      "longValue" : null,
+      "strValue" : null
+    } ],
+    "SHARED_SCOPE" : [ ]
+  },
+  "calculatedFields" : [ ]
+}

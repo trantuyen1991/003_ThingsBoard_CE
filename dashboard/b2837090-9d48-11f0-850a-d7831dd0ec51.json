@@ -1,0 +1,37 @@
+{
+  "entityType" : "DASHBOARD",
+  "entity" : {
+    "title" : "OEE_OVERVIEW",
+    "image" : null,
+    "mobileHide" : false,
+    "mobileOrder" : null,
+    "configuration" : {
+      "description" : ""
+    },
+    "name" : "OEE_OVERVIEW",
+    "resources" : null,
+    "assignedCustomers" : null,
+    "externalId" : null,
+    "id" : {
+      "entityType" : "DASHBOARD",
+      "id" : "b2837090-9d48-11f0-850a-d7831dd0ec51"
+    }
+  },
+  "relations" : [ {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "EDGE",
+      "id" : "81271ca0-9d1a-11f0-aa25-b717be2261f8"
+    },
+    "to" : {
+      "entityType" : "DASHBOARD",
+      "id" : "b2837090-9d48-11f0-850a-d7831dd0ec51"
+    },
+    "type" : "ManagedByEdge",
+    "typeGroup" : "COMMON",
+    "version" : 16783
+  } ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ ]
+  }
+}

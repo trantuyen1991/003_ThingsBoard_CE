@@ -1,0 +1,3681 @@
+{
+  "entityType" : "RULE_CHAIN",
+  "entity" : {
+    "additionalInfo" : {
+      "description" : ""
+    },
+    "configuration" : null,
+    "debugMode" : false,
+    "externalId" : null,
+    "firstRuleNodeId" : {
+      "entityType" : "RULE_NODE",
+      "id" : "f7328c60-fd54-11ef-a29e-77ccb691aad9"
+    },
+    "id" : {
+      "entityType" : "RULE_CHAIN",
+      "id" : "f72482a0-fd54-11ef-a29e-77ccb691aad9"
+    },
+    "name" : "GP_Alarm01",
+    "root" : false,
+    "type" : "CORE"
+  },
+  "metaData" : {
+    "connections" : [ {
+      "fromIndex" : 0,
+      "toIndex" : 1,
+      "type" : "True"
+    }, {
+      "fromIndex" : 0,
+      "toIndex" : 2,
+      "type" : "False"
+    }, {
+      "fromIndex" : 0,
+      "toIndex" : 3,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 0,
+      "toIndex" : 3,
+      "type" : "False"
+    }, {
+      "fromIndex" : 0,
+      "toIndex" : 3,
+      "type" : "True"
+    }, {
+      "fromIndex" : 3,
+      "toIndex" : 4,
+      "type" : "True"
+    }, {
+      "fromIndex" : 3,
+      "toIndex" : 5,
+      "type" : "False"
+    }, {
+      "fromIndex" : 3,
+      "toIndex" : 6,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 3,
+      "toIndex" : 6,
+      "type" : "False"
+    }, {
+      "fromIndex" : 3,
+      "toIndex" : 6,
+      "type" : "True"
+    }, {
+      "fromIndex" : 6,
+      "toIndex" : 7,
+      "type" : "True"
+    }, {
+      "fromIndex" : 6,
+      "toIndex" : 8,
+      "type" : "False"
+    }, {
+      "fromIndex" : 6,
+      "toIndex" : 9,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 6,
+      "toIndex" : 9,
+      "type" : "False"
+    }, {
+      "fromIndex" : 6,
+      "toIndex" : 9,
+      "type" : "True"
+    }, {
+      "fromIndex" : 9,
+      "toIndex" : 10,
+      "type" : "True"
+    }, {
+      "fromIndex" : 9,
+      "toIndex" : 11,
+      "type" : "False"
+    }, {
+      "fromIndex" : 9,
+      "toIndex" : 12,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 9,
+      "toIndex" : 12,
+      "type" : "False"
+    }, {
+      "fromIndex" : 9,
+      "toIndex" : 12,
+      "type" : "True"
+    }, {
+      "fromIndex" : 12,
+      "toIndex" : 13,
+      "type" : "True"
+    }, {
+      "fromIndex" : 12,
+      "toIndex" : 14,
+      "type" : "False"
+    }, {
+      "fromIndex" : 12,
+      "toIndex" : 15,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 12,
+      "toIndex" : 15,
+      "type" : "False"
+    }, {
+      "fromIndex" : 12,
+      "toIndex" : 15,
+      "type" : "True"
+    }, {
+      "fromIndex" : 15,
+      "toIndex" : 16,
+      "type" : "True"
+    }, {
+      "fromIndex" : 15,
+      "toIndex" : 17,
+      "type" : "False"
+    }, {
+      "fromIndex" : 15,
+      "toIndex" : 18,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 15,
+      "toIndex" : 18,
+      "type" : "False"
+    }, {
+      "fromIndex" : 15,
+      "toIndex" : 18,
+      "type" : "True"
+    }, {
+      "fromIndex" : 18,
+      "toIndex" : 19,
+      "type" : "True"
+    }, {
+      "fromIndex" : 18,
+      "toIndex" : 20,
+      "type" : "False"
+    }, {
+      "fromIndex" : 18,
+      "toIndex" : 21,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 18,
+      "toIndex" : 21,
+      "type" : "False"
+    }, {
+      "fromIndex" : 18,
+      "toIndex" : 21,
+      "type" : "True"
+    }, {
+      "fromIndex" : 21,
+      "toIndex" : 22,
+      "type" : "True"
+    }, {
+      "fromIndex" : 21,
+      "toIndex" : 23,
+      "type" : "False"
+    }, {
+      "fromIndex" : 21,
+      "toIndex" : 24,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 21,
+      "toIndex" : 24,
+      "type" : "False"
+    }, {
+      "fromIndex" : 21,
+      "toIndex" : 24,
+      "type" : "True"
+    }, {
+      "fromIndex" : 24,
+      "toIndex" : 25,
+      "type" : "True"
+    }, {
+      "fromIndex" : 24,
+      "toIndex" : 26,
+      "type" : "False"
+    }, {
+      "fromIndex" : 24,
+      "toIndex" : 27,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 24,
+      "toIndex" : 27,
+      "type" : "False"
+    }, {
+      "fromIndex" : 24,
+      "toIndex" : 27,
+      "type" : "True"
+    }, {
+      "fromIndex" : 27,
+      "toIndex" : 28,
+      "type" : "True"
+    }, {
+      "fromIndex" : 27,
+      "toIndex" : 29,
+      "type" : "False"
+    }, {
+      "fromIndex" : 27,
+      "toIndex" : 30,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 27,
+      "toIndex" : 30,
+      "type" : "False"
+    }, {
+      "fromIndex" : 27,
+      "toIndex" : 30,
+      "type" : "True"
+    }, {
+      "fromIndex" : 30,
+      "toIndex" : 31,
+      "type" : "True"
+    }, {
+      "fromIndex" : 30,
+      "toIndex" : 32,
+      "type" : "False"
+    }, {
+      "fromIndex" : 30,
+      "toIndex" : 33,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 30,
+      "toIndex" : 33,
+      "type" : "False"
+    }, {
+      "fromIndex" : 30,
+      "toIndex" : 33,
+      "type" : "True"
+    }, {
+      "fromIndex" : 33,
+      "toIndex" : 34,
+      "type" : "True"
+    }, {
+      "fromIndex" : 33,
+      "toIndex" : 35,
+      "type" : "False"
+    }, {
+      "fromIndex" : 33,
+      "toIndex" : 36,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 33,
+      "toIndex" : 36,
+      "type" : "False"
+    }, {
+      "fromIndex" : 33,
+      "toIndex" : 36,
+      "type" : "True"
+    }, {
+      "fromIndex" : 36,
+      "toIndex" : 37,
+      "type" : "True"
+    }, {
+      "fromIndex" : 36,
+      "toIndex" : 38,
+      "type" : "False"
+    }, {
+      "fromIndex" : 36,
+      "toIndex" : 39,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 36,
+      "toIndex" : 39,
+      "type" : "False"
+    }, {
+      "fromIndex" : 36,
+      "toIndex" : 39,
+      "type" : "True"
+    }, {
+      "fromIndex" : 39,
+      "toIndex" : 40,
+      "type" : "True"
+    }, {
+      "fromIndex" : 39,
+      "toIndex" : 41,
+      "type" : "False"
+    }, {
+      "fromIndex" : 39,
+      "toIndex" : 42,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 39,
+      "toIndex" : 42,
+      "type" : "False"
+    }, {
+      "fromIndex" : 39,
+      "toIndex" : 42,
+      "type" : "True"
+    }, {
+      "fromIndex" : 42,
+      "toIndex" : 43,
+      "type" : "True"
+    }, {
+      "fromIndex" : 42,
+      "toIndex" : 44,
+      "type" : "False"
+    }, {
+      "fromIndex" : 42,
+      "toIndex" : 45,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 42,
+      "toIndex" : 45,
+      "type" : "False"
+    }, {
+      "fromIndex" : 42,
+      "toIndex" : 45,
+      "type" : "True"
+    }, {
+      "fromIndex" : 45,
+      "toIndex" : 46,
+      "type" : "True"
+    }, {
+      "fromIndex" : 45,
+      "toIndex" : 47,
+      "type" : "False"
+    }, {
+      "fromIndex" : 45,
+      "toIndex" : 48,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 45,
+      "toIndex" : 48,
+      "type" : "False"
+    }, {
+      "fromIndex" : 45,
+      "toIndex" : 48,
+      "type" : "True"
+    }, {
+      "fromIndex" : 48,
+      "toIndex" : 49,
+      "type" : "True"
+    }, {
+      "fromIndex" : 48,
+      "toIndex" : 50,
+      "type" : "False"
+    }, {
+      "fromIndex" : 48,
+      "toIndex" : 51,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 48,
+      "toIndex" : 51,
+      "type" : "False"
+    }, {
+      "fromIndex" : 48,
+      "toIndex" : 51,
+      "type" : "True"
+    }, {
+      "fromIndex" : 51,
+      "toIndex" : 52,
+      "type" : "True"
+    }, {
+      "fromIndex" : 51,
+      "toIndex" : 53,
+      "type" : "False"
+    }, {
+      "fromIndex" : 51,
+      "toIndex" : 54,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 51,
+      "toIndex" : 54,
+      "type" : "False"
+    }, {
+      "fromIndex" : 51,
+      "toIndex" : 54,
+      "type" : "True"
+    }, {
+      "fromIndex" : 54,
+      "toIndex" : 55,
+      "type" : "True"
+    }, {
+      "fromIndex" : 54,
+      "toIndex" : 56,
+      "type" : "False"
+    }, {
+      "fromIndex" : 54,
+      "toIndex" : 57,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 54,
+      "toIndex" : 57,
+      "type" : "False"
+    }, {
+      "fromIndex" : 54,
+      "toIndex" : 57,
+      "type" : "True"
+    }, {
+      "fromIndex" : 57,
+      "toIndex" : 58,
+      "type" : "True"
+    }, {
+      "fromIndex" : 57,
+      "toIndex" : 59,
+      "type" : "False"
+    }, {
+      "fromIndex" : 57,
+      "toIndex" : 60,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 57,
+      "toIndex" : 60,
+      "type" : "False"
+    }, {
+      "fromIndex" : 57,
+      "toIndex" : 60,
+      "type" : "True"
+    }, {
+      "fromIndex" : 60,
+      "toIndex" : 61,
+      "type" : "True"
+    }, {
+      "fromIndex" : 60,
+      "toIndex" : 62,
+      "type" : "False"
+    }, {
+      "fromIndex" : 60,
+      "toIndex" : 63,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 60,
+      "toIndex" : 63,
+      "type" : "False"
+    }, {
+      "fromIndex" : 60,
+      "toIndex" : 63,
+      "type" : "True"
+    }, {
+      "fromIndex" : 63,
+      "toIndex" : 64,
+      "type" : "True"
+    }, {
+      "fromIndex" : 63,
+      "toIndex" : 65,
+      "type" : "False"
+    }, {
+      "fromIndex" : 63,
+      "toIndex" : 66,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 63,
+      "toIndex" : 66,
+      "type" : "False"
+    }, {
+      "fromIndex" : 63,
+      "toIndex" : 66,
+      "type" : "True"
+    }, {
+      "fromIndex" : 66,
+      "toIndex" : 67,
+      "type" : "True"
+    }, {
+      "fromIndex" : 66,
+      "toIndex" : 68,
+      "type" : "False"
+    }, {
+      "fromIndex" : 66,
+      "toIndex" : 69,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 66,
+      "toIndex" : 69,
+      "type" : "False"
+    }, {
+      "fromIndex" : 66,
+      "toIndex" : 69,
+      "type" : "True"
+    }, {
+      "fromIndex" : 69,
+      "toIndex" : 70,
+      "type" : "True"
+    }, {
+      "fromIndex" : 69,
+      "toIndex" : 71,
+      "type" : "False"
+    }, {
+      "fromIndex" : 69,
+      "toIndex" : 72,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 69,
+      "toIndex" : 72,
+      "type" : "False"
+    }, {
+      "fromIndex" : 69,
+      "toIndex" : 72,
+      "type" : "True"
+    }, {
+      "fromIndex" : 72,
+      "toIndex" : 73,
+      "type" : "True"
+    }, {
+      "fromIndex" : 72,
+      "toIndex" : 74,
+      "type" : "False"
+    }, {
+      "fromIndex" : 72,
+      "toIndex" : 75,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 72,
+      "toIndex" : 75,
+      "type" : "False"
+    }, {
+      "fromIndex" : 72,
+      "toIndex" : 75,
+      "type" : "True"
+    }, {
+      "fromIndex" : 75,
+      "toIndex" : 76,
+      "type" : "True"
+    }, {
+      "fromIndex" : 75,
+      "toIndex" : 77,
+      "type" : "False"
+    }, {
+      "fromIndex" : 75,
+      "toIndex" : 78,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 75,
+      "toIndex" : 78,
+      "type" : "False"
+    }, {
+      "fromIndex" : 75,
+      "toIndex" : 78,
+      "type" : "True"
+    }, {
+      "fromIndex" : 78,
+      "toIndex" : 79,
+      "type" : "True"
+    }, {
+      "fromIndex" : 78,
+      "toIndex" : 80,
+      "type" : "False"
+    }, {
+      "fromIndex" : 78,
+      "toIndex" : 81,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 78,
+      "toIndex" : 81,
+      "type" : "False"
+    }, {
+      "fromIndex" : 78,
+      "toIndex" : 81,
+      "type" : "True"
+    }, {
+      "fromIndex" : 81,
+      "toIndex" : 82,
+      "type" : "True"
+    }, {
+      "fromIndex" : 81,
+      "toIndex" : 83,
+      "type" : "False"
+    }, {
+      "fromIndex" : 81,
+      "toIndex" : 84,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 81,
+      "toIndex" : 84,
+      "type" : "False"
+    }, {
+      "fromIndex" : 81,
+      "toIndex" : 84,
+      "type" : "True"
+    }, {
+      "fromIndex" : 84,
+      "toIndex" : 85,
+      "type" : "True"
+    }, {
+      "fromIndex" : 84,
+      "toIndex" : 86,
+      "type" : "False"
+    }, {
+      "fromIndex" : 84,
+      "toIndex" : 87,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 84,
+      "toIndex" : 87,
+      "type" : "False"
+    }, {
+      "fromIndex" : 84,
+      "toIndex" : 87,
+      "type" : "True"
+    }, {
+      "fromIndex" : 87,
+      "toIndex" : 88,
+      "type" : "True"
+    }, {
+      "fromIndex" : 87,
+      "toIndex" : 89,
+      "type" : "False"
+    }, {
+      "fromIndex" : 87,
+      "toIndex" : 90,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 87,
+      "toIndex" : 90,
+      "type" : "False"
+    }, {
+      "fromIndex" : 87,
+      "toIndex" : 90,
+      "type" : "True"
+    }, {
+      "fromIndex" : 90,
+      "toIndex" : 91,
+      "type" : "True"
+    }, {
+      "fromIndex" : 90,
+      "toIndex" : 92,
+      "type" : "False"
+    }, {
+      "fromIndex" : 90,
+      "toIndex" : 93,
+      "type" : "Failure"
+    }, {
+      "fromIndex" : 90,
+      "toIndex" : 93,
+      "type" : "False"
+    }, {
+      "fromIndex" : 90,
+      "toIndex" : 93,
+      "type" : "True"
+    }, {
+      "fromIndex" : 93,
+      "toIndex" : 94,
+      "type" : "True"
+    }, {
+      "fromIndex" : 93,
+      "toIndex" : 95,
+      "type" : "False"
+    } ],
+    "firstNodeIndex" : 0,
+    "nodes" : [ {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 300,
+        "layoutY" : 30
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 0)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7328c60-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script00",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A000-EMERGENCY STOP!",
+        "layoutX" : 650,
+        "layoutY" : 30
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A000-Emergency.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f732b370-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm00",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 650,
+        "layoutY" : 70
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A000-Emergency."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f732b371-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm00",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 300,
+        "layoutY" : 130
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 1)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f732b372-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script01",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A001-Air pressure - LOSS.",
+        "layoutX" : 650,
+        "layoutY" : 130
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A001-Air pressure Too Low.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f732b373-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm01",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 650,
+        "layoutY" : 170
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A001-Air pressure Too Low."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f732da80-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm01",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 300,
+        "layoutY" : 230
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 2)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73328a0-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script02",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].W002-X-Axis FORWARD Limit Sensor-Active",
+        "layoutX" : 650,
+        "layoutY" : 230
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].W002-X-Axis FORWARD Limit Sensor-Active.",
+        "severity" : "WARNING",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7334fb0-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm02",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 650,
+        "layoutY" : 270
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].W002-X-Axis FORWARD Limit Sensor-Active."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7334fb1-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm02",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 300,
+        "layoutY" : 330
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 3)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7334fb2-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script03",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A003-X-Axis FORWARD Inhibit Sensor-Active",
+        "layoutX" : 650,
+        "layoutY" : 330
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A003-X-Axis FORWARD Inhibit Sensor-Active.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7334fb3-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm03",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 650,
+        "layoutY" : 370
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A003-X-Axis FORWARD Inhibit Sensor-Active."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73376c0-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm03",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 300,
+        "layoutY" : 430
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 4)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73376c1-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script04",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].W004-X-Axis REVERSE Limit Sensor-Active",
+        "layoutX" : 650,
+        "layoutY" : 430
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].W004-X-Axis REVERSE Limit Sensor-Active.",
+        "severity" : "WARNING",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7341300-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm04",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 650,
+        "layoutY" : 470
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].W004-X-Axis REVERSE Limit Sensor-Active."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7341301-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm04",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 300,
+        "layoutY" : 530
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 5)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7341302-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script05",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A005-X-Axis REVERSE Inhibit Sensor-Active",
+        "layoutX" : 650,
+        "layoutY" : 530
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A005-X-Axis REVERSE Inhibit Sensor-Active.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7343a10-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm05",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 650,
+        "layoutY" : 570
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A005-X-Axis REVERSE Inhibit Sensor-Active."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7343a11-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm05",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 300,
+        "layoutY" : 630
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 6)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7343a12-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script06",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].W006-Z-Axis FORWARD Limit Sensor-Active",
+        "layoutX" : 650,
+        "layoutY" : 630
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].W006-Z-Axis FORWARD Limit Sensor-Active.",
+        "severity" : "WARNING",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f734d650-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm06",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 650,
+        "layoutY" : 670
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].W006-Z-Axis FORWARD Limit Sensor-Active."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f734fd60-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm06",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 300,
+        "layoutY" : 730
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 7)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f734fd61-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script07",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A007-Z-Axis FORWARD Inhibit Sensor-Active",
+        "layoutX" : 650,
+        "layoutY" : 730
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A007-Z-Axis FORWARD Inhibit Sensor-Active.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f734fd62-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm07",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 650,
+        "layoutY" : 770
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A007-Z-Axis FORWARD Inhibit Sensor-Active."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7354b80-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm07",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 300,
+        "layoutY" : 830
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 8)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7354b81-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script08",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].W008-Z-Axis REVERSE Limit Sensor-Active",
+        "layoutX" : 650,
+        "layoutY" : 830
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].W008-Z-Axis REVERSE Limit Sensor-Active.",
+        "severity" : "WARNING",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7354b82-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm08",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 650,
+        "layoutY" : 870
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].W008-Z-Axis REVERSE Limit Sensor-Active."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7357290-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm08",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 300,
+        "layoutY" : 930
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 9)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7357291-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script09",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A009-Z-Axis REVERSE Inhibit Sensor-Active",
+        "layoutX" : 650,
+        "layoutY" : 930
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A009-Z-Axis REVERSE Inhibit Sensor-Active.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7357292-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm09",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 650,
+        "layoutY" : 970
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A009-Z-Axis REVERSE Inhibit Sensor-Active."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7357293-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm09",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 300,
+        "layoutY" : 1030
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 10)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7360ed0-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script10",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A010-X-Axis-AL001 -Overcurrent",
+        "layoutX" : 650,
+        "layoutY" : 1030
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A010-X-Axis-AL001 -Overcurrent.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7360ed1-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm10",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 650,
+        "layoutY" : 1070
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A010-X-Axis-AL001 -Overcurrent."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7360ed2-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm10",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 300,
+        "layoutY" : 1130
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 11)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7360ed3-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script11",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A011-X-Axis-AL002-Overvoltage",
+        "layoutX" : 650,
+        "layoutY" : 1130
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A011-X-Axis-AL002-Overvoltage.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73635e0-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm11",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 650,
+        "layoutY" : 1170
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A011-X-Axis-AL002-Overvoltage."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73635e1-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm11",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 300,
+        "layoutY" : 1230
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 12)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7365cf0-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script12",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A012-X-Axis-AL003-Undervoltage",
+        "layoutX" : 650,
+        "layoutY" : 1230
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A012-X-Axis-AL003-Undervoltage.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7368400-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm12",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 650,
+        "layoutY" : 1270
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A012-X-Axis-AL003-Undervoltage."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7368401-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm12",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 300,
+        "layoutY" : 1330
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 13)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7368402-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script13",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A013-X-Axis-AL004-Motor error",
+        "layoutX" : 650,
+        "layoutY" : 1330
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A013-X-Axis-AL004-Motor error.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7368403-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm13",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 650,
+        "layoutY" : 1370
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A013-X-Axis-AL004-Motor error."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f736ab10-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm13",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 300,
+        "layoutY" : 1430
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 14)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f736ab11-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script14",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A014-X-Axis-AL005-Regeneration error",
+        "layoutX" : 650,
+        "layoutY" : 1430
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A014-X-Axis-AL005-Regeneration error.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f736ab12-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm14",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 650,
+        "layoutY" : 1470
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A014-X-Axis-AL005-Regeneration error."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f736ab13-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm14",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 300,
+        "layoutY" : 1530
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 15)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f736f930-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script15",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A015-X-Axis-AL006-Overload",
+        "layoutX" : 650,
+        "layoutY" : 1530
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A015-X-Axis-AL006-Overload.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7372040-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm15",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 650,
+        "layoutY" : 1570
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A015-X-Axis-AL006-Overload."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7372041-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm15",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 900,
+        "layoutY" : 30
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 16)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7372042-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script16",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A016-X-Axis-AL007-Overspeed",
+        "layoutX" : 1250,
+        "layoutY" : 30
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A016-X-Axis-AL007-Overspeed.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7376e60-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm16",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1250,
+        "layoutY" : 70
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A016-X-Axis-AL007-Overspeed."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7376e61-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm16",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 900,
+        "layoutY" : 130
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 17)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f737e390-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script17",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A017-X-Axis-AL008-Abnormal pulse control command",
+        "layoutX" : 1250,
+        "layoutY" : 130
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A017-X-Axis-AL008-Abnormal pulse control command.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f737e391-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm17",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1250,
+        "layoutY" : 170
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A017-X-Axis-AL008-Abnormal pulse control command."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73831b0-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm17",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 900,
+        "layoutY" : 230
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 18)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73831b1-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script18",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A018-X-Axis-AL009-Excessive deviation",
+        "layoutX" : 1250,
+        "layoutY" : 230
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A018-X-Axis-AL009-Excessive deviation.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73858c0-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm18",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1250,
+        "layoutY" : 270
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A018-X-Axis-AL009-Excessive deviation."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7387fd0-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm18",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 900,
+        "layoutY" : 330
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 19)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7387fd1-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script19",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A019-X-Axis-AL011-Encoder error",
+        "layoutX" : 1250,
+        "layoutY" : 330
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A019-X-Axis-AL011-Encoder error.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7387fd2-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm19",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1250,
+        "layoutY" : 370
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A019-X-Axis-AL011-Encoder error."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f738a6e0-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm19",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 900,
+        "layoutY" : 430
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 20)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f738cdf0-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script20",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A020-X-Axis-AL012-Adjustment error",
+        "layoutX" : 1250,
+        "layoutY" : 430
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A020-X-Axis-AL012-Adjustment error.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f738cdf1-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm20",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1250,
+        "layoutY" : 470
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A020-X-Axis-AL012-Adjustment error."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f738cdf2-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm20",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 900,
+        "layoutY" : 530
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 21)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f738cdf3-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script21",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A021-X-Axis-AL013-Emergency stop activated",
+        "layoutX" : 1250,
+        "layoutY" : 530
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A021-X-Axis-AL013-Emergency stop activated.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f738f500-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm21",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1250,
+        "layoutY" : 570
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A021-X-Axis-AL013-Emergency stop activated."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f738f501-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm21",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 900,
+        "layoutY" : 630
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 22)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f738f502-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script22",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A022-X-Axis-AL014-Reverse limit switch error",
+        "layoutX" : 1250,
+        "layoutY" : 630
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A022-X-Axis-AL014-Reverse limit switch error.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7394320-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm22",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1250,
+        "layoutY" : 670
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A022-X-Axis-AL014-Reverse limit switch error."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7396a30-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm22",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 900,
+        "layoutY" : 730
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 23)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7396a31-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script23",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A023-X-Axis-AL015-Forward limit switch error",
+        "layoutX" : 1250,
+        "layoutY" : 730
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A023-X-Axis-AL015-Forward limit switch error.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7396a32-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm23",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1250,
+        "layoutY" : 770
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A023-X-Axis-AL015-Forward limit switch error."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7396a33-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm23",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 900,
+        "layoutY" : 830
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 24)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7396a34-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script24",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A024-X-Axis-AL016-IGBT temperature error",
+        "layoutX" : 1250,
+        "layoutY" : 830
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A024-X-Axis-AL016-IGBT temperature error.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7399140-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm24",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1250,
+        "layoutY" : 870
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A024-X-Axis-AL016-IGBT temperature error."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7399141-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm24",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 900,
+        "layoutY" : 930
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 25)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f7399142-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script25",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A025-X-Axis-AL017-Memory error",
+        "layoutX" : 1250,
+        "layoutY" : 930
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A025-X-Axis-AL017-Memory error.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73a0670-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm25",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1250,
+        "layoutY" : 970
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A025-X-Axis-AL017-Memory error."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73a0671-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm25",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 900,
+        "layoutY" : 1030
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 26)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73aa2b0-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script26",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A026-X-Axis-AL018-Encoder output error",
+        "layoutX" : 1250,
+        "layoutY" : 1030
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A026-X-Axis-AL018-Encoder output error.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73aa2b1-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm26",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1250,
+        "layoutY" : 1070
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A026-X-Axis-AL018-Encoder output error."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73aa2b2-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm26",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 900,
+        "layoutY" : 1130
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 27)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73ac9c0-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script27",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A027-X-Axis-AL019-Serial communication error",
+        "layoutX" : 1250,
+        "layoutY" : 1130
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A027-X-Axis-AL019-Serial communication error.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73ac9c1-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm27",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1250,
+        "layoutY" : 1170
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A027-X-Axis-AL019-Serial communication error."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73ac9c2-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm27",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 900,
+        "layoutY" : 1230
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 28)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73b3ef0-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script28",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A028-X-Axis-AL020-Serial communication time out",
+        "layoutX" : 1250,
+        "layoutY" : 1230
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A028-X-Axis-AL020-Serial communication time out.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73b6600-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm28",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1250,
+        "layoutY" : 1270
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A028-X-Axis-AL020-Serial communication time out."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73b6601-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm28",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 900,
+        "layoutY" : 1330
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 29)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73b6602-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script29",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A029-X-Axis-AL022-Input power phase loss",
+        "layoutX" : 1250,
+        "layoutY" : 1330
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A029-X-Axis-AL022-Input power phase loss.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73b6603-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm29",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1250,
+        "layoutY" : 1370
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A029-X-Axis-AL022-Input power phase loss."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73b8d10-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm29",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 900,
+        "layoutY" : 1430
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 30)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73b8d11-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script30",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A030-X-Axis-AL023-Pre-overload warning",
+        "layoutX" : 1250,
+        "layoutY" : 1430
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A030-X-Axis-AL023-Pre-overload warning.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73b8d12-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm30",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1250,
+        "layoutY" : 1470
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A030-X-Axis-AL023-Pre-overload warning."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73b8d13-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm30",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 900,
+        "layoutY" : 1530
+      },
+      "configuration" : {
+        "scriptLang" : "JS",
+        "jsScript" : "var status = msg.G1_nFb_Alarm; // Ensure status is defined\r\n\r\nif (msgType == 'POST_TELEMETRY_REQUEST') {\r\n    if (metadata.deviceType == 'OPC_ECU_GP_COM') {\r\n        metadata.bFb_Alarm = (status & (1 << 31)) != 0;\r\n        return metadata.bFb_Alarm;\r\n    } \r\n}\r\n\r\n\r\n\r\n",
+        "tbelScript" : ""
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73bb420-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Script31",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbJsFilterNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "[GP].A031-X-Axis-AL024-Encoder initial magnetic field error",
+        "layoutX" : 1250,
+        "layoutY" : 1530
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\r\nif (metadata.prevAlarmDetails != null) {\r\n    details = JSON.parse(metadata.prevAlarmDetails);\r\n    //remove prevAlarmDetails from metadata\r\n    metadata.remove('prevAlarmDetails');\r\n    //now metadata is the same as it comes IN this rule node\r\n}\r\nreturn details;\r\n\r\n",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "[GP].A031-X-Axis-AL024-Encoder initial magnetic field error.",
+        "severity" : "CRITICAL",
+        "propagate" : true,
+        "relationTypes" : [ ],
+        "propagateToOwner" : true,
+        "propagateToTenant" : true,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73bdb30-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Create Alarm31",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1250,
+        "layoutY" : 1570
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\nreturn details;",
+        "alarmType" : "[GP].A031-X-Axis-AL024-Encoder initial magnetic field error."
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "f73c5060-fd54-11ef-a29e-77ccb691aad9"
+      },
+      "name" : "Clear Alarm31",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbClearAlarmNode"
+    } ],
+    "ruleChainConnections" : null
+  },
+  "relations" : [ {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "RULE_CHAIN",
+      "id" : "0db411a0-f794-11ef-98d3-970a03318b0b"
+    },
+    "to" : {
+      "entityType" : "RULE_CHAIN",
+      "id" : "f72482a0-fd54-11ef-a29e-77ccb691aad9"
+    },
+    "type" : "Uses",
+    "typeGroup" : "COMMON",
+    "version" : 16772
+  } ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ ]
+  }
+}

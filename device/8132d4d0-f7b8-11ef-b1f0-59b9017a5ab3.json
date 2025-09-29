@@ -1,0 +1,135 @@
+{
+  "entityType" : "DEVICE",
+  "entity" : {
+    "additionalInfo" : {
+      "lastConnectedGateway" : "df5b1d90-f7b0-11ef-b1f0-59b9017a5ab3"
+    },
+    "customerId" : {
+      "entityType" : "CUSTOMER",
+      "id" : "0dcb1c10-f794-11ef-98d3-970a03318b0b"
+    },
+    "deviceData" : {
+      "configuration" : {
+        "type" : "DEFAULT"
+      },
+      "transportConfiguration" : {
+        "type" : "DEFAULT"
+      }
+    },
+    "deviceProfileId" : {
+      "entityType" : "DEVICE_PROFILE",
+      "id" : "51f94390-f7bb-11ef-b1f0-59b9017a5ab3"
+    },
+    "externalId" : null,
+    "firmwareId" : null,
+    "id" : {
+      "entityType" : "DEVICE",
+      "id" : "8132d4d0-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "label" : "03.Lift Cylinder",
+    "name" : "PD_Lift Cylinder",
+    "softwareId" : null,
+    "type" : "OPC_ECU_PD_CY"
+  },
+  "credentials" : {
+    "credentialsId" : "6LinkaxpMHGBXInSk6mp",
+    "credentialsType" : "ACCESS_TOKEN",
+    "credentialsValue" : null
+  },
+  "relations" : [ {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "c15ad330-fa99-11ef-b44b-ab91aca17cf4"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "8132d4d0-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 16030
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "df5b1d90-f7b0-11ef-b1f0-59b9017a5ab3"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "8132d4d0-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 51
+  } ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ {
+      "booleanValue" : false,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "active",
+      "lastUpdateTs" : 1743259825991,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "inactivityAlarmTime",
+      "lastUpdateTs" : 1743259825991,
+      "longValue" : 1743259825989,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastActivityTime",
+      "lastUpdateTs" : 1743259180324,
+      "longValue" : 1743259179103,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastConnectTime",
+      "lastUpdateTs" : 1743258378793,
+      "longValue" : 1743258378793,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastDisconnectTime",
+      "lastUpdateTs" : 1743259179110,
+      "longValue" : 1743259179110,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "type",
+      "lastUpdateTs" : 1741685548610,
+      "longValue" : null,
+      "strValue" : "OPC_ECU_PD_CY"
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : 0.65,
+      "jsonValue" : null,
+      "key" : "xPos",
+      "lastUpdateTs" : 1741836205185,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : 0.5,
+      "jsonValue" : null,
+      "key" : "yPos",
+      "lastUpdateTs" : 1741836200306,
+      "longValue" : null,
+      "strValue" : null
+    } ],
+    "SHARED_SCOPE" : [ ]
+  },
+  "calculatedFields" : [ ]
+}

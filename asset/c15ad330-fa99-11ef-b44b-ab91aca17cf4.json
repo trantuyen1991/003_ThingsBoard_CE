@@ -1,0 +1,142 @@
+{
+  "entityType" : "ASSET",
+  "entity" : {
+    "additionalInfo" : {
+      "description" : ""
+    },
+    "assetProfileId" : {
+      "entityType" : "ASSET_PROFILE",
+      "id" : "fe85b310-fa99-11ef-b44b-ab91aca17cf4"
+    },
+    "customerId" : {
+      "entityType" : "CUSTOMER",
+      "id" : "0dcb1c10-f794-11ef-98d3-970a03318b0b"
+    },
+    "externalId" : null,
+    "id" : {
+      "entityType" : "ASSET",
+      "id" : "c15ad330-fa99-11ef-b44b-ab91aca17cf4"
+    },
+    "label" : "Pallet",
+    "name" : "001_Pallet Dispenser",
+    "type" : "Pallet Machine"
+  },
+  "relations" : [ {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "c15ad330-fa99-11ef-b44b-ab91aca17cf4"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "80a11c20-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 16026
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "c15ad330-fa99-11ef-b44b-ab91aca17cf4"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "80e57820-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 16028
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "c15ad330-fa99-11ef-b44b-ab91aca17cf4"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "8132d4d0-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 16030
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "c15ad330-fa99-11ef-b44b-ab91aca17cf4"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "817498c0-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 16027
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "c15ad330-fa99-11ef-b44b-ab91aca17cf4"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "81ab1210-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 16029
+  } ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "address",
+      "lastUpdateTs" : 1741275720890,
+      "longValue" : null,
+      "strValue" : "6-8 Đ. Số 16, Phường Linh Trung, Thủ Đức, Hồ Chí Minh"
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "email",
+      "lastUpdateTs" : 1741275678527,
+      "longValue" : null,
+      "strValue" : "tranthetuyen.realgroup@gmail.com"
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "floor",
+      "lastUpdateTs" : 1741278102366,
+      "longValue" : 5,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "officeManager",
+      "lastUpdateTs" : 1741275656068,
+      "longValue" : null,
+      "strValue" : "Trần Thế Tuyên"
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "officePlan",
+      "lastUpdateTs" : 1741684274876,
+      "longValue" : null,
+      "strValue" : "/api/images/public/lkQwmfkCUKOIRlW3WakvAv79nmqQQapz"
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "phone",
+      "lastUpdateTs" : 1741275642416,
+      "longValue" : null,
+      "strValue" : "+84 333 143 329"
+    } ]
+  },
+  "calculatedFields" : [ ]
+}

@@ -1,0 +1,122 @@
+{
+  "entityType" : "DEVICE",
+  "entity" : {
+    "additionalInfo" : {
+      "gateway" : true
+    },
+    "customerId" : {
+      "entityType" : "CUSTOMER",
+      "id" : "13814000-1dd2-11b2-8080-808080808080"
+    },
+    "deviceData" : {
+      "configuration" : {
+        "type" : "DEFAULT"
+      },
+      "transportConfiguration" : {
+        "type" : "DEFAULT"
+      }
+    },
+    "deviceProfileId" : {
+      "entityType" : "DEVICE_PROFILE",
+      "id" : "b84f29c0-6a02-11f0-8024-cb5fb8512124"
+    },
+    "externalId" : null,
+    "firmwareId" : null,
+    "id" : {
+      "entityType" : "DEVICE",
+      "id" : "8087ba30-6f79-11f0-9d5f-a9ffab889c4f"
+    },
+    "label" : "",
+    "name" : "TTC_Ubuntu",
+    "softwareId" : null,
+    "type" : "Default"
+  },
+  "credentials" : {
+    "credentialsId" : "mrldsLuWYkWt8kSkAPao",
+    "credentialsType" : "ACCESS_TOKEN",
+    "credentialsValue" : null
+  },
+  "relations" : [ {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "8087ba30-6f79-11f0-9d5f-a9ffab889c4f"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "03cec700-6f82-11f0-9d5f-a9ffab889c4f"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 16779
+  } ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ {
+      "booleanValue" : false,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "active",
+      "lastUpdateTs" : 1759116084894,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "inactivityAlarmTime",
+      "lastUpdateTs" : 1759116084891,
+      "longValue" : 1759116084891,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastActivityTime",
+      "lastUpdateTs" : 1759115459773,
+      "longValue" : 1759115458656,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastConnectTime",
+      "lastUpdateTs" : 1759114248564,
+      "longValue" : 1759114248563,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastDisconnectTime",
+      "lastUpdateTs" : 1759115458679,
+      "longValue" : 1759115458679,
+      "strValue" : null
+    } ],
+    "SHARED_SCOPE" : [ {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : "{\"name\":\"BMS\",\"type\":\"odbc\",\"enableRemoteLogging\":false,\"logLevel\":\"INFO\",\"configuration\":\"bms.json\",\"configurationJson\":{\"connection\":{\"str\":\"Driver={MySQL ODBC 9.3 Unicode Driver};Server=192.168.58.6;Port=3306;Database=bms_db;Uid=thingsboard;Pwd=@thingsboard;\",\"attributes\":{\"autocommit\":true,\"timeout\":0},\"encoding\":\"utf-8\",\"decoding\":{\"char\":\"utf-8\",\"wchar\":\"utf-8\",\"metadata\":\"utf-16le\"},\"reconnect\":true,\"reconnectPeriod\":60},\"pyodbc\":{\"pooling\":false},\"polling\":{\"query\":\"SELECT Time_Stamp, I1, I2, I3, Power, Demand, P1, P2, P3 FROM bms_db.mbtcp00 WHERE Time_Stamp > ? ORDER BY Time_Stamp ASC LIMIT 1\",\"period\":1,\"iterator\":{\"column\":\"Time_Stamp\",\"query\":\"SELECT MAX(Time_Stamp) - 1 FROM bms_db.mbtcp00\",\"persistent\":false}},\"mapping\":{\"device\":{\"type\":\"odbc\",\"name\":\"mbtcp00\"},\"sendDataOnlyOnChange\":true,\"timeseries\":[{\"name\":\"I1\",\"column\":\"I1\"},{\"name\":\"I2\",\"column\":\"I2\"},{\"name\":\"I3\",\"column\":\"I3\"},{\"name\":\"Power\",\"column\":\"Power\"},{\"name\":\"Demand\",\"column\":\"Demand\"},{\"name\":\"P1\",\"column\":\"P1\"},{\"name\":\"P2\",\"column\":\"P2\"},{\"name\":\"P3\",\"column\":\"P3\"}]},\"serverSideRpc\":{\"enableUnknownRpc\":false,\"overrideRpcConfig\":true,\"methods\":[\"procedureOne\",{\"name\":\"procedureTwo\",\"args\":[\"One\",2,3]}]},\"name\":\"BMS\",\"id\":\"223b4f93-c766-4273-b33a-113cad4d23c5\",\"logLevel\":\"INFO\",\"enableRemoteLogging\":false,\"configVersion\":\"3.7.6\",\"reportStrategy\":{\"type\":\"ON_CHANGE\"}},\"configVersion\":\"3.7.6\",\"reportStrategy\":{\"type\":\"ON_CHANGE\"},\"ts\":1754131006021}",
+      "key" : "BMS",
+      "lastUpdateTs" : 1754131005700,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : "{\"mode\":\"advanced\",\"name\":\"TCP\",\"type\":\"modbus\",\"logLevel\":\"INFO\",\"configuration\":\"tcp.json\",\"configurationJson\":{\"master\":{\"slaves\":[{\"host\":\"192.168.58.6\",\"port\":502,\"method\":\"socket\",\"unitId\":20,\"deviceName\":\"M20\",\"deviceType\":\"Default\",\"timeout\":35,\"byteOrder\":\"BIG\",\"wordOrder\":\"BIG\",\"retries\":true,\"retryOnEmpty\":true,\"retryOnInvalid\":true,\"pollPeriod\":500,\"connectAttemptTimeMs\":500,\"connectAttemptCount\":5,\"waitAfterFailedAttemptsMs\":30000,\"reportStrategy\":{\"type\":\"ON_CHANGE_OR_REPORT_PERIOD\",\"reportPeriod\":1000},\"type\":\"tcp\",\"attributes\":[],\"timeseries\":[{\"tag\":\"Phase_A\",\"type\":\"16int\",\"address\":0,\"objectsCount\":1,\"functionCode\":3},{\"tag\":\"Phase_B\",\"type\":\"16int\",\"address\":1,\"objectsCount\":1,\"functionCode\":3},{\"tag\":\"Phase_C\",\"type\":\"16int\",\"address\":2,\"objectsCount\":1,\"functionCode\":3},{\"tag\":\"Bit_01\",\"type\":\"bits\",\"address\":0,\"objectsCount\":1,\"functionCode\":1},{\"tag\":\"Bit_02\",\"type\":\"bits\",\"address\":1,\"objectsCount\":1,\"functionCode\":1},{\"tag\":\"Bit_03\",\"type\":\"bits\",\"address\":2,\"objectsCount\":1,\"functionCode\":1}],\"attributeUpdates\":[],\"rpc\":[{\"tag\":\"Phase_A\",\"type\":\"16int\",\"address\":0,\"objectsCount\":1,\"functionCode\":6},{\"tag\":\"Phase_B\",\"type\":\"16int\",\"address\":1,\"objectsCount\":1,\"functionCode\":6},{\"tag\":\"Phase_C\",\"type\":\"16int\",\"address\":2,\"objectsCount\":1,\"functionCode\":6},{\"tag\":\"Bit_01\",\"type\":\"bits\",\"address\":0,\"objectsCount\":1,\"functionCode\":5},{\"tag\":\"Bit_02\",\"type\":\"bits\",\"address\":1,\"objectsCount\":1,\"functionCode\":5},{\"tag\":\"Bit_03\",\"type\":\"bits\",\"address\":2,\"objectsCount\":1,\"functionCode\":5}]}]},\"logLevel\":\"INFO\",\"name\":\"TCP\",\"enableRemoteLogging\":false,\"id\":\"582a9e18-d713-4cb3-ab83-59d3f39235bd\",\"configVersion\":\"3.7.6\"},\"configVersion\":\"3.7.6\",\"ts\":1754137235828}",
+      "key" : "TCP",
+      "lastUpdateTs" : 1754137235431,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : "[\"BMS\",\"TCP\"]",
+      "key" : "active_connectors",
+      "lastUpdateTs" : 1754137151347,
+      "longValue" : null,
+      "strValue" : null
+    } ]
+  },
+  "calculatedFields" : [ ]
+}

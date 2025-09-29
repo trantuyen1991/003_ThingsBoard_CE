@@ -1,0 +1,98 @@
+{
+  "entityType" : "WIDGET_TYPE",
+  "entity" : {
+    "fqn" : "ttc_controlwidget_01",
+    "name" : "TTC_ControlWidget_01",
+    "deprecated" : false,
+    "image" : null,
+    "description" : null,
+    "descriptor" : {
+      "type" : "rpc",
+      "sizeX" : 7.5,
+      "sizeY" : 3,
+      "resources" : [ ],
+      "templateHtml" : "    <form #rpcForm=\"ngForm\" (submit)=\"sendCommand()\">\n      <div class=\"mat-content mat-padding flex flex-col\">\n         <!--Key01-->\n        <mat-form-field class=\"mat-block\">\n          <mat-label>Field Input</mat-label>\n          <input matInput required name=\"Key01\" #rpcMethodField=\"ngModel\" \n            [(ngModel)]=\"Key01\"\n            (change)=\"Key01onChange()\"\n            (focus)=\"Key01isEditing = true\"\n            (blur)=\"Key01isEditing = false\"/>\n          <mat-error *ngIf=\"rpcMethodField.hasError('required')\">\n            RPC method name is required.\n          </mat-error>\n        </mat-form-field>\n        <!--Key02-->\n        <mat-slider\n            class=\"example-margin\"\n            [disabled]=\"disabled\"\n            [max]=\"100\"\n            [min]=\"0\"\n            [step]=\"0\"\n            [discrete]=\"true\"\n            [showTickMarks]=\"false\">\n          <input matSliderThumb  #slider name=\"Key02\" \n            #rpcParamsField=\"ngModel\"  placeholder=\"Speed Setting\" \n            [(ngModel)]=\"Key02\"\n            (change)=\"Key02onChange($event)\"\n            (input)=\"Key02onInput($event)\">\n        </mat-slider>\n        \n        <p><mat-slide-toggle name=\"bKey01\" #rpcMethodField=\"ngModel\"\n            [(ngModel)]=\"bKey01\"\n            (change)=\"bKey01onChange($event)\"\n            (focus)=\"bKey01isEditing = true\">\n            {{ bKey01 ? 'Auto Mode' : 'Manual Mode' }}\n        </mat-slide-toggle>\n        \n        <mat-checkbox name=\"bKey02\" #rpcMethodField=\"ngModel\"\n            [(ngModel)]=\"bKey02\"\n            (change)=\"bKey02onChange($event)\">\n            {{ bKey02 ? 'Enable' : 'Disable' }}\n        </mat-checkbox></p>\n      \n        <button [disabled]=\"rpcForm.invalid || !rpcForm.dirty\" mat-raised-button color=\"primary\" type=\"submit\" >\n          Send RPC command\n        </button>\n        <div>\n          <label>RPC command response</label>\n          <div style=\"width: 100%; height: 100px; border: solid 2px gray\" [innerHTML]=\"rpcCommandResponse\">\n          </div>\n        </div>\n      </div>\n    </form>\n",
+      "templateCss" : "",
+      "controllerScript" : "self.onInit = function () {\r\n    const scope = self.ctx.$scope;\r\n    // console.log(\"defaultSubscription\", self.ctx.defaultSubscription);\r\n    // console.log(\"settings\", self.ctx.settings);\r\n    // Khởi tạo giá trị mặc định\r\n    scope.Key01 = 0;\r\n    scope.Key02 = 0;\r\n    scope.Key03 = 0;\r\n    scope.bKey01 = 0;\r\n    scope.bKey02 = 0;\r\n\r\n    // Trạng thái đang chỉnh sửa để không bị ghi đè bởi subscription\r\n    scope.Key01isEditing = false;\r\n    scope.Key02isEditing = false;\r\n    scope.Key03isEditing = false;\r\n    scope.bKey01isEditing = false;\r\n    scope.bKey01isEditing = false;\r\n\r\n    // Lấy method RPC từ cấu hình settings form\r\n    const method01 = self.ctx.settings?.Key01 || \"Phase_A\";\r\n    const method02 = self.ctx.settings?.Key02 || \"Phase_B\";\r\n    \r\n    const method04 = self.ctx.settings?.bKey01 || \"Bit_01\";\r\n    const method05 = self.ctx.settings?.bKey02 || \"Bit_02\";\r\n\r\n    // Gửi lệnh RPC khi thay đổi giá trị\r\n    scope.Key01onChange = function () {\r\n        scope.Key01isEditing = true;\r\n        self.sendRPC(method01, scope.Key01, () => {\r\n            scope.Key01isEditing = false;\r\n        });\r\n    };\r\n\r\n    scope.Key02onChange = function () {\r\n        scope.Key02isEditing = true;\r\n        self.sendRPC(method02, scope.Key02, () => {\r\n            scope.Key02isEditing = false;\r\n        });\r\n    };\r\n    \r\n    scope.Key02onInput = function () {\r\n        scope.Key02isEditing = true;\r\n        self.sendRPC(method02, scope.Key02, () => {\r\n            scope.Key02isEditing = false;\r\n        });\r\n    };\r\n    \r\n    scope.bKey01onChange = function () {\r\n        scope.bKey01isEditing = true;\r\n        self.sendRPC(method04, scope.bKey01, () => {\r\n            scope.bKey01isEditing = false;\r\n        });\r\n    };\r\n    \r\n    scope.bKey02onChange = function () {\r\n        scope.bKey02isEditing = true;\r\n        self.sendRPC(method05, scope.bKey02, () => {\r\n            scope.bKey02isEditing = false;\r\n        });\r\n    };\r\n    \r\n    scope.sendCommand = function () {\r\n        //\r\n    };\r\n    self.subscriptionApi();\r\n};\r\n\r\nself.subscriptionApi = function(){\r\n    var targetEntityId = self.ctx.defaultSubscription;  // ✅ Dùng dấu chấm (.)\r\n    console.log(\"targetEntityId:\",targetEntityId);\r\n    if (!targetEntityId || !targetEntityId.id) {\r\n        console.warn(\"⚠️ Không tìm thấy targetEntityId. Subscription bị hủy.\");\r\n        return; // 🔥 Không tạo subscription nếu thiếu ID\r\n    }\r\n    \r\n    const datasources = [\r\n        {\r\n            type: \"entity\", //Indicates that there is a subscription to entity data\r\n            dataKeys: [\r\n                {\r\n                    decimals: 0,\r\n                    label: \"Phase_A\",\r\n                    name: \"Phase_A\",\r\n                    settings: {\r\n                        aggregation: \"NONE\"  // ✅ Thêm dòng này\r\n                    },\r\n                    type: \"timeseries\"\r\n                },\r\n                {\r\n                    decimals: 0,\r\n                    label: \"Phase_B\",\r\n                    name: \"Phase_B\",\r\n                    settings: {\r\n                        aggregation: \"NONE\"\r\n                    },\r\n                    type: \"timeseries\"\r\n                },\r\n                {\r\n                    decimals: 0,\r\n                    label: \"Phase_C\",\r\n                    name: \"Phase_C\",\r\n                    settings: {\r\n                        aggregation: \"NONE\"\r\n                    },\r\n                    type: \"timeseries\"\r\n                },\r\n                {\r\n                    decimals: 0,\r\n                    label: \"Bit_01\",\r\n                    name: \"Bit_01\",\r\n                    settings: {\r\n                        aggregation: \"NONE\"\r\n                    },\r\n                    type: \"timeseries\"\r\n                },\r\n                {\r\n                    decimals: 0,\r\n                    label: \"Bit_02\",\r\n                    name: \"Bit_02\",\r\n                    settings: {\r\n                        aggregation: \"NONE\"\r\n                    },\r\n                    type: \"timeseries\"\r\n                },\r\n                {\r\n                    decimals: 0,\r\n                    label: \"Bit_03\",\r\n                    name: \"Bit_03\",\r\n                    settings: {\r\n                        aggregation: \"NONE\"\r\n                    },\r\n                    type: \"timeseries\"\r\n                }\r\n            ],\r\n            entityFilter: //Describes entities (See Entity Filters topic)\r\n            {\r\n                type: \"entityName\",\r\n                entityType: \"DEVICE\",\r\n                entityNameFilter: \"M20\"\r\n            },\r\n            keyFilters: //Filtering entity by keys (See Key Filters topic)\r\n            []\r\n        }\r\n    ];\r\n    const subscriptionOptions = {\r\n        type: 'latest', //Subscription type\r\n        datasources: datasources, //Describes what data you want to subscribe\r\n        ignoreDataUpdateOnIntervalTick: true, //if true onDataUpdated will be triggered only when new data appears otherwise onDataUpdate will be triggered every second\r\n        useDashboardTimewindow: true,\r\n        callbacks: //Sets callbacks for subscription\r\n        {\r\n            onDataUpdated: () => {\r\n                //Data ready to processing\r\n                self.onDataUpdated();\r\n            }\r\n        }\r\n    };\r\n    var customSubscription;\r\n    self.ctx.subscriptionApi.createSubscription(subscriptionOptions, true).subscribe(\r\n        (subscription) => {\r\n            //Data is not available here! Code below just indicates where data will save.\r\n            self.customSubscription = subscription; //Saves subscription information into widget context\r\n            // self.ctx.data = subscription.data; //Saves data into widget context\r\n            // self.ctx.datasources = subscription.datasources; //Saves datasource into widget context\r\n            // self.ctx.dataPages = subscription.dataPages; //Saves dataPages into widget context\r\n            // self.ctx.datasourcePages = subscription.datasourcePages; //Saves datasourcePages into widget context\r\n        }\r\n     );\r\n}\r\n\r\nself.removeSubscription = function(){\r\n    self.ctx.subscriptionApi.removeSubscription(self.customSubscription.id);\r\n    console.log(\"removeSubscription id:\",self.customSubscription.id);\r\n}\r\n\r\n// Cập nhật dữ liệu từ subscription\r\nself.onDataUpdated = function () {\r\n    const scope = self.ctx.$scope;\r\n    const data = self.customSubscription?.data || [];\r\n    const value01 = data[0]?.data[0][1] || undefined;\r\n    const value02 = data[1]?.data[0][1] || undefined;\r\n    \r\n    const bvalue01 = data[3]?.data[0][1] || undefined;\r\n    const bvalue02 = data[4]?.data[0][1] || undefined;\r\n    console.log(\"customSubscription\", self.customSubscription);\r\n    console.log(\"settings\", self.ctx.settings);\r\n\r\n    // console.log(\"value\",bvalue01);\r\n    if (!scope.Key01isEditing && value01 !== undefined) {\r\n        scope.Key01 = value01;\r\n    }\r\n    if (!scope.Key02isEditing && value02 !== undefined) {\r\n        scope.Key02 = value02;\r\n    }\r\n    // if (key === \"Key03\" && !scope.Key03isEditing) {\r\n    //     scope.Key03 = value;\r\n    // }\r\n    if (!scope.bKey01isEditing && bvalue01 !== undefined) {\r\n        scope.bKey01 = String(bvalue01).toLowerCase() === 'true';\r\n    }\r\n    if (!scope.bKey02isEditing && bvalue02 !== undefined) {\r\n        scope.bKey02 = String(bvalue02).toLowerCase() === 'true';\r\n    }\r\n\r\n\r\n    self.ctx.detectChanges();\r\n};\r\n    \r\n    // Gửi lệnh RPC (oneWay hoặc twoWay)\r\nself.sendRPC = function (method, value, callback) {\r\n    const scope = self.ctx.$scope;\r\n    const timeout = self.ctx.settings?.requestTimeout || 5000;\r\n    const oneWay = self.ctx.settings?.oneWayElseTwoWay ?? false;\r\n    console.log(\"rpcMethod:\",method,\"rpcParams:\",value,\"timeout:\",timeout,\"oneWay:\",oneWay,\"callback:\",callback);\r\n    const observable = oneWay\r\n        ? self.ctx.controlApi.sendOneWayCommand(method, value, timeout)\r\n        : self.ctx.controlApi.sendTwoWayCommand(method, value, timeout);\r\n\r\n    observable.subscribe(\r\n        res => {\r\n            scope.rpcCommandResponse = oneWay\r\n                ? \"Đã gửi lệnh một chiều.\"\r\n                : \"Phản hồi từ thiết bị:<br>\" + JSON.stringify(res, null, 2);\r\n            self.ctx.detectChanges();\r\n            setTimeout(() => {\r\n                if (callback) callback();\r\n            }, 1000);\r\n            \r\n        },\r\n        err => {\r\n            scope.rpcCommandResponse = \"Lỗi khi gửi RPC:<br>Status: \" + err.status + \"<br>Status text: '\" + err.statusText + \"'\";\r\n            self.ctx.detectChanges();\r\n            setTimeout(() => {\r\n                if (callback) callback();\r\n            }, 1000);\r\n        }\r\n    );\r\n};\r\n",
+      "settingsForm" : [ {
+        "id" : "oneWayElseTwoWay",
+        "name" : "Is One Way Command",
+        "hint" : "Select RPC mode",
+        "group" : "RPC Parameter",
+        "type" : "switch",
+        "default" : false,
+        "required" : true
+      }, {
+        "id" : "requestTimeout",
+        "name" : "RPC request timeout",
+        "group" : "RPC Parameter",
+        "type" : "number",
+        "default" : 5000,
+        "required" : true
+      }, {
+        "id" : "Key01",
+        "name" : "Key01",
+        "hint" : "Fiel the name of key for Slider",
+        "group" : "Key Selector",
+        "type" : "text",
+        "default" : "Phase_A",
+        "required" : true
+      }, {
+        "id" : "Key02",
+        "name" : "Key02",
+        "hint" : "Fiel the name of key for InputBox",
+        "group" : "Key Selector",
+        "type" : "text",
+        "default" : "Phase_B",
+        "required" : true
+      }, {
+        "id" : "Key03",
+        "name" : "Key03",
+        "hint" : "Fiel the name of key for SelectBox",
+        "group" : "Key Selector",
+        "type" : "text",
+        "default" : "Phase_C",
+        "required" : true
+      }, {
+        "id" : "bKey01",
+        "name" : "bKey01",
+        "hint" : "Fiel the name of key for SwitchMode",
+        "group" : "Key Selector",
+        "type" : "text",
+        "default" : "Bit_01",
+        "required" : true
+      }, {
+        "id" : "bKey02",
+        "name" : "bKey02",
+        "hint" : "Fiel the name of key for SwitchMode",
+        "group" : "Key Selector",
+        "type" : "text",
+        "default" : "Bit_02",
+        "required" : true
+      }, {
+        "id" : "bKey03",
+        "name" : "bKey03",
+        "hint" : "Fiel the name of key for SwitchMode",
+        "group" : "Key Selector",
+        "type" : "text",
+        "default" : "Bit_03",
+        "required" : true
+      } ],
+      "dataKeySettingsForm" : [ ],
+      "hasBasicMode" : true,
+      "defaultConfig" : "{\"showTitle\":true,\"backgroundColor\":\"#fff\",\"color\":\"rgba(0, 0, 0, 0.87)\",\"padding\":\"8px\",\"settings\":{},\"title\":\"TTC_ControlWidget_01\",\"decimals\":null,\"targetDevice\":{\"type\":\"device\"}}"
+    },
+    "externalId" : null,
+    "resources" : null,
+    "id" : {
+      "entityType" : "WIDGET_TYPE",
+      "id" : "c7a2d210-6c77-11f0-a4dc-31de93273ce6"
+    },
+    "scada" : false,
+    "tags" : null
+  },
+  "relations" : [ ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ ]
+  }
+}

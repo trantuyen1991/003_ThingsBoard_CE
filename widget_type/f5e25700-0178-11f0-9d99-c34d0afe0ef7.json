@@ -1,0 +1,49 @@
+{
+  "entityType" : "WIDGET_TYPE",
+  "entity" : {
+    "fqn" : "ttc_prc02",
+    "name" : "TTC_PRC02",
+    "deprecated" : false,
+    "image" : "tb-image;/api/images/system/Horizontal slider.svg",
+    "description" : "Allows users to move thumb of a slider to send commands to devices or update attributes/time series data. Configurable settings let users define how to retrieve the initial state and specify actions for the value change.",
+    "descriptor" : {
+      "type" : "rpc",
+      "sizeX" : 4.5,
+      "sizeY" : 4,
+      "resources" : [ ],
+      "templateHtml" : "<form #rpcForm=\"ngForm\" (submit)=\"sendCommand()\">\n    <!--..........................Parameter Content.............................-->\n    <div class=\"mat-content mat-padding flex flex-col\">\n        <mat-label>nSp_Current</mat-label>\n        <mat-form-field class=\"example-margin example-width\">\n            <input matInput type=\"number\" [(ngModel)]=\"rpcParams1\">\n        </mat-form-field>\n        <div class=\"example-label-container\">\n          <label class=\"example-value-label\">{{slider.value}} %</label>\n        </div>\n        <mat-slider\n            class=\"example-margin\"\n            [disabled]=\"disabled\"\n            [max]=\"100\"\n            [min]=\"0\"\n            [step]=\"0\"\n            [discrete]=\"true\"\n            [showTickMarks]=\"false\">\n          <input matSliderThumb [(ngModel)]=\"rpcParams1\" #slider\n            name=\"rpcParams1\" \n            #rpcParamsField1=\"ngModel\"  placeholder=\"Parameter 1\" >\n        </mat-slider>\n        <tb-slider-widget\n            [ctx]='ctx'\n            [widgetTitlePanel]=\"widgetTitlePanel\">\n        </tb-slider-widget>\n        <section class=\"example-section\">\n            <mat-slide-toggle matInput required \n                name=\"rpcParams2\"\n                #rpcParamsField2=\"ngModel\" [(ngModel)]=\"rpcParams2\" placeholder=\"Parameter 2\">\n            </mat-slide-toggle>\n            <mat-checkbox \n                name=\"rpcParams2\"\n                #rpcParamsField2=\"ngModel\" [(ngModel)]=\"rpcParams2\" placeholder=\"Parameter 2\">\n                bCm_Enable\n            </mat-checkbox>\n        </section>\n    </div>\n    <div class=\"mat-content mat-padding flex flex-col\">\n          <div class=\"flex h-full flex-1 flex-col items-stretch justify-center\">\n    <div>My first latest values widget.</div>\n        <div class=\"flex flex-1 flex-row items-center justify-around\" *ngFor=\"let dataKeyData of data\">\n                <div>{{dataKeyData.dataKey.label}}:</div>\n                <div>{{(dataKeyData.data[0] && dataKeyData.data[0][0]) | date : 'yyyy-MM-dd HH:mm:ss' }}</div>\n                <div>{{dataKeyData.data[0] && dataKeyData.data[0][1]}}</div>\n            </div>\n         </div>\n        <!-- Submit Button -->\n        <button mat-raised-button color=\"primary\" type=\"submit\">\n            Send RPC command\n        </button>\n\n        <!-- Response Output -->\n        <label>RPC command response:</label>\n        <div style=\"width: 100%; height: 100px; border: solid 2px gray;\" [innerHTML]=\"rpcCommandResponse\"></div>\n    </div>\n</form>",
+      "templateCss" : "",
+      "controllerScript" : "self.onInit = function() {\n    self.ctx.$scope.actionWidget.onInit();\n    // Sen RPC Command\n    self.ctx.$scope.sendCommand = function() {\n        var rpcMethod1 = \"Phase_A\";//self.ctx.$scope.rpcMethod1;\n        var rpcParams1 = self.ctx.$scope.rpcParams1;\n        var rpcMethod2 = \"Phase_B\";//self.ctx.$scope.rpcMethod2;\n        var rpcParams2 = self.ctx.$scope.rpcParams2;\n        var timeout = self.ctx.settings.requestTimeout;\n        var oneWayElseTwoWay = self.ctx.settings.oneWayElseTwoWay ? true : false;\n\n        var commandObservable;\n\n        if (oneWayElseTwoWay) {\n            commandObservable = self.ctx.controlApi.sendOneWayCommand(rpcMethod1, rpcParams1, timeout);\n            commandObservable = self.ctx.controlApi.sendOneWayCommand(rpcMethod2, rpcParams2, timeout);\n        } else {\n            commandObservable = self.ctx.controlApi.sendTwoWayCommand(rpcMethod1, rpcParams1, timeout);\n            commandObservable = self.ctx.controlApi.sendTwoWayCommand(rpcMethod2, rpcParams2, timeout);\n        }\n        commandObservable.subscribe(\n            function (response) {\n                if (oneWayElseTwoWay) {\n                    self.ctx.$scope.rpcCommandResponse = \"Command was successfully received by device.<br> No response body because of one way command mode.\";\n                } else {\n                    self.ctx.$scope.rpcCommandResponse = \"Response from device:<br>\";                    \n                    self.ctx.$scope.rpcCommandResponse += JSON.stringify(response, undefined, 2);\n                }\n                self.ctx.detectChanges();\n            },\n            function (rejection) {\n                self.ctx.$scope.rpcCommandResponse = \"Failed to send command to the device:<br>\"\n                self.ctx.$scope.rpcCommandResponse += \"Status: \" + rejection.status + \"<br>\";\n                self.ctx.$scope.rpcCommandResponse += \"Status text: '\" + rejection.statusText + \"'\";\n                self.ctx.detectChanges();\n            }\n            \n        );\n    }\n}\n\nself.typeParameters = function() {\n    return {\n        previewWidth: '360px',\n        previewHeight: '220px',\n        embedTitlePanel: true,\n        displayRpcMessageToast: false\n    };\n};\n\nself.onDestroy = function() {\n}\n",
+      "settingsForm" : [ {
+        "id" : "oneWayElseTwoWay",
+        "name" : "Is One Way Command",
+        "type" : "switch",
+        "default" : true,
+        "required" : false
+      }, {
+        "id" : "requestTimeout",
+        "name" : "RPC request timeout",
+        "type" : "number",
+        "default" : 5000,
+        "required" : false
+      } ],
+      "dataKeySettingsForm" : [ ],
+      "settingsDirective" : "tb-slider-widget-settings",
+      "hasBasicMode" : true,
+      "basicModeDirective" : "tb-slider-basic-config",
+      "defaultConfig" : "{\"showTitle\":true,\"backgroundColor\":\"#ffffff\",\"color\":\"rgba(0, 0, 0, 0.87)\",\"padding\":\"0px\",\"settings\":{},\"title\":\"TTC_PRC02\",\"dropShadow\":true,\"enableFullscreen\":false,\"widgetStyle\":{},\"actions\":{},\"widgetCss\":\"\",\"noDataDisplayMessage\":\"\",\"titleFont\":{\"size\":16,\"sizeUnit\":\"px\",\"family\":null,\"weight\":\"500\",\"style\":null,\"lineHeight\":\"24px\"},\"showTitleIcon\":false,\"titleTooltip\":\"\",\"titleStyle\":{\"fontSize\":\"16px\",\"fontWeight\":400},\"pageSize\":1024,\"titleIcon\":\"\",\"iconColor\":\"rgba(0, 0, 0, 0.87)\",\"iconSize\":\"14px\",\"configMode\":\"basic\",\"titleColor\":\"rgba(0, 0, 0, 0.87)\"}"
+    },
+    "externalId" : null,
+    "resources" : null,
+    "id" : {
+      "entityType" : "WIDGET_TYPE",
+      "id" : "f5e25700-0178-11f0-9d99-c34d0afe0ef7"
+    },
+    "scada" : false,
+    "tags" : [ "command", "downlink", "device configuration", "device control", "invocation", "remote method", "remote function", "interface", "subroutine call", "inter-process communication", "server request", "update attribute", "set attribute", "add time-series", "slider" ]
+  },
+  "relations" : [ ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ ]
+  }
+}

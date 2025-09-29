@@ -1,0 +1,89 @@
+{
+  "entityType" : "WIDGET_TYPE",
+  "entity" : {
+    "fqn" : "ttc_inputfield01",
+    "name" : "TTC_InputField01",
+    "deprecated" : false,
+    "image" : null,
+    "description" : null,
+    "descriptor" : {
+      "type" : "rpc",
+      "sizeX" : 7.5,
+      "sizeY" : 3,
+      "resources" : [ ],
+      "templateHtml" : "\r\n<div class=\"flex h-full flex-1 flex-col items-stretch justify-around\" >\r\n     <div class=\"tb-label\">Phase_A:</div>\r\n      <mat-form-field class=\"tb-form-field\" appearance=\"fill\">\r\n        <input matInput placeholder=\"Value\" \r\n        [(ngModel)]=\"deviceName\"\r\n        (change)=\"onInputChange()\"\r\n        (focus)=\"onFocus()\"\r\n       (blur)=\"onBlur()\">\r\n      </mat-form-field>\r\n</div>\r\n",
+      "templateCss" : "",
+      "controllerScript" : "\r\nself.onInit = function() {\r\n    const scope = self.ctx.$scope;\r\n    scope.deviceName = ''; \r\n    console.log(\"self.ctx.$container\", self.ctx.$container);\r\n    console.log(\"self.ctx.$scope\", self.ctx.$scope);\r\n    console.log(\"defaultSubscription\", self.ctx.defaultSubscription);\r\n\r\n    //   scope.deviceName = '';\r\n    scope.isEditing = false; // <-- trạng thái đang gõ\r\n\r\n    scope.onFocus = function() {\r\n        scope.isEditing = true;\r\n    };\r\n\r\n    scope.onBlur = function() {\r\n        scope.isEditing = false;\r\n    };\r\n    \r\n\r\n    // self.ctx.$scope.onInputChange = function() {\r\n    //     console.log(\"rpcMethod:\",rpcMethod,\"rpcParams:\",rpcParams,\"timeout:\",timeout,\"oneWayElseTwoWay:\",oneWayElseTwoWay);\r\n    //     scope.isEditing = true;\r\n    //     console.log(\"RPC Response:\",SendRpcCommand(rpcMethod,rpcParams,timeout,oneWayElseTwoWay));\r\n    //     scope.isEditing = false;\r\n    // }\r\n    scope.onInputChange = function() {\r\n        const dataKey = self.ctx.data?.[0]?.dataKey;\r\n        const rpcMethod = dataKey?.name || \"Phase_B\";\r\n        const rpcParams = scope.deviceName; \r\n        var timeout = self.ctx.settings.requestTimeout;\r\n        var oneWayElseTwoWay = self.ctx.settings.oneWayElseTwoWay ? true : false;\r\n        console.log(\"rpcMethod:\", rpcMethod, \"rpcParams:\", rpcParams, \"timeout:\", timeout, \"oneWayElseTwoWay:\", oneWayElseTwoWay);\r\n        scope.isEditing = true;\r\n    \r\n        SendRpcCommand(rpcMethod, rpcParams, timeout, oneWayElseTwoWay, function (result) {\r\n            console.log(\"RPC Response:\", result);\r\n            // scope.rpcCommandResponse = result; // nếu cần hiển thị trong UI\r\n            scope.isEditing = false;\r\n            self.ctx.detectChanges();\r\n        });\r\n    };\r\n\r\n};\r\n\r\nself.onDataUpdated = function() {\r\n    const scope = self.ctx.$scope;\r\n    const data = self.ctx.defaultSubscription?.data?.[0]?.data?.[0];\r\n    const value = data?.[1];\r\n\r\n    if (!scope.isEditing && value !== undefined) {\r\n        // scope.deviceName = value;\r\n        self.ctx.detectChanges(); // cập nhật giao diện\r\n    }\r\n};\r\n\r\n\r\nfunction SendRpcCommand(rpcMethod, rpcParams, timeout, oneWayElseTwoWay, callback) {\r\n    var commandObservable;\r\n    if (oneWayElseTwoWay) {\r\n        commandObservable = self.ctx.controlApi.sendOneWayCommand(rpcMethod, rpcParams, timeout);\r\n    } else {\r\n        commandObservable = self.ctx.controlApi.sendTwoWayCommand(rpcMethod, rpcParams, timeout);\r\n    }\r\n\r\n    commandObservable.subscribe(\r\n        function (response) {\r\n            let msg;\r\n            if (oneWayElseTwoWay) {\r\n                msg = \"Command was successfully received by device.<br> No response body because of one way command mode.\";\r\n            } else {\r\n                msg = \"Response from device:<br>\" + JSON.stringify(response, null, 2);\r\n            }\r\n            callback(msg);\r\n        },\r\n        function (rejection) {\r\n            let msg = \"Failed to send command to the device:<br>\";\r\n            msg += \"Status: \" + rejection.status + \"<br>\";\r\n            msg += \"Status text: '\" + rejection.statusText + \"'\";\r\n            callback(msg);\r\n        }\r\n    );\r\n}\r\n\r\n",
+      "settingsForm" : [ {
+        "id" : "oneWayElseTwoWay",
+        "name" : "Is One Way Command",
+        "type" : "switch",
+        "default" : false,
+        "required" : false
+      }, {
+        "id" : "requestTimeout",
+        "name" : "RPC request timeout",
+        "type" : "number",
+        "default" : 5000,
+        "required" : false
+      }, {
+        "id" : "K03",
+        "name" : "Phase_C",
+        "type" : "number",
+        "default" : 50,
+        "required" : false
+      }, {
+        "id" : "K02",
+        "name" : "Phase_B",
+        "type" : "number",
+        "default" : 20,
+        "required" : false
+      } ],
+      "dataKeySettingsForm" : [ {
+        "id" : "K01",
+        "name" : "Phase_A",
+        "hint" : "Hint_A",
+        "group" : "Group_A",
+        "type" : "number",
+        "default" : 10,
+        "min" : 0,
+        "max" : 1000,
+        "step" : 1
+      }, {
+        "id" : "K02",
+        "name" : "Phase_B",
+        "hint" : "Hint_B",
+        "group" : "Group_B",
+        "type" : "number",
+        "default" : 20,
+        "min" : 0,
+        "max" : 1000,
+        "step" : 1
+      }, {
+        "id" : "K03",
+        "name" : "Phase_C",
+        "hint" : "Hint_C",
+        "group" : "Group_C",
+        "type" : "number",
+        "default" : 30,
+        "min" : 0,
+        "max" : 1000,
+        "step" : 1
+      } ],
+      "hasBasicMode" : true,
+      "defaultConfig" : "{\"showTitle\":true,\"backgroundColor\":\"#fff\",\"color\":\"rgba(0, 0, 0, 0.87)\",\"padding\":\"8px\",\"settings\":{},\"title\":\"TTC_InputField01\",\"decimals\":null,\"targetDevice\":{\"type\":\"device\"}}"
+    },
+    "externalId" : null,
+    "resources" : null,
+    "id" : {
+      "entityType" : "WIDGET_TYPE",
+      "id" : "2e92b0f0-6b95-11f0-908e-6f582a62a13e"
+    },
+    "scada" : false,
+    "tags" : null
+  },
+  "relations" : [ ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ ]
+  }
+}

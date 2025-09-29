@@ -1,0 +1,142 @@
+{
+  "entityType" : "DASHBOARD",
+  "entity" : {
+    "title" : "01_ControlWidget",
+    "image" : null,
+    "mobileHide" : false,
+    "mobileOrder" : null,
+    "configuration" : {
+      "description" : "",
+      "widgets" : {
+        "3836ab59-1def-9225-0ee0-2e3f654ee3e1" : {
+          "typeFullFqn" : "tenant.ttc_inputfield02",
+          "type" : "rpc",
+          "sizeX" : 7.5,
+          "sizeY" : 3,
+          "config" : {
+            "showTitle" : true,
+            "backgroundColor" : "#fff",
+            "color" : "rgba(0, 0, 0, 0.87)",
+            "padding" : "8px",
+            "settings" : {
+              "oneWayElseTwoWay" : false,
+              "requestTimeout" : 5000,
+              "Key01" : "Phase_A",
+              "Key02" : "Phase_B",
+              "Key03" : "Phase_C",
+              "bKey01" : "Bit_01",
+              "bKey02" : "Bit_02",
+              "bKey03" : "Bit_03"
+            },
+            "title" : "TTC_InputField02",
+            "decimals" : null,
+            "targetDevice" : {
+              "type" : "device",
+              "deviceId" : "b84fed10-6a02-11f0-8024-cb5fb8512124"
+            },
+            "datasources" : [ ]
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "3836ab59-1def-9225-0ee0-2e3f654ee3e1"
+        }
+      },
+      "states" : {
+        "default" : {
+          "name" : "01_ControlWidget",
+          "root" : true,
+          "layouts" : {
+            "main" : {
+              "widgets" : {
+                "3836ab59-1def-9225-0ee0-2e3f654ee3e1" : {
+                  "sizeX" : 5,
+                  "sizeY" : 6,
+                  "row" : 0,
+                  "col" : 0
+                }
+              },
+              "gridSettings" : {
+                "layoutType" : "default",
+                "backgroundColor" : "#eeeeee",
+                "columns" : 24,
+                "margin" : 10,
+                "outerMargin" : true,
+                "backgroundSizeMode" : "100%"
+              }
+            }
+          }
+        }
+      },
+      "entityAliases" : {
+        "6f73dcf4-3a16-c1d6-5458-541d33aa08ec" : {
+          "id" : "6f73dcf4-3a16-c1d6-5458-541d33aa08ec",
+          "alias" : "MODBUS",
+          "filter" : {
+            "type" : "singleEntity",
+            "resolveMultiple" : false,
+            "singleEntity" : {
+              "entityType" : "DEVICE",
+              "id" : "b84fed10-6a02-11f0-8024-cb5fb8512124"
+            }
+          }
+        }
+      },
+      "filters" : { },
+      "timewindow" : {
+        "displayValue" : "",
+        "hideAggregation" : false,
+        "hideAggInterval" : false,
+        "hideTimezone" : false,
+        "selectedTab" : 0,
+        "realtime" : {
+          "realtimeType" : 0,
+          "interval" : 1000,
+          "timewindowMs" : 60000,
+          "quickInterval" : "CURRENT_DAY",
+          "hideInterval" : false,
+          "hideLastInterval" : false,
+          "hideQuickInterval" : false
+        },
+        "history" : {
+          "historyType" : 0,
+          "interval" : 1000,
+          "timewindowMs" : 60000,
+          "fixedTimewindow" : {
+            "startTimeMs" : 1753453338239,
+            "endTimeMs" : 1753539738239
+          },
+          "quickInterval" : "CURRENT_DAY",
+          "hideInterval" : false,
+          "hideLastInterval" : false,
+          "hideFixedInterval" : false,
+          "hideQuickInterval" : false
+        },
+        "aggregation" : {
+          "type" : "AVG",
+          "limit" : 25000
+        }
+      },
+      "settings" : {
+        "stateControllerId" : "entity",
+        "showTitle" : false,
+        "showDashboardsSelect" : true,
+        "showEntitiesSelect" : true,
+        "showDashboardTimewindow" : true,
+        "showDashboardExport" : true,
+        "toolbarAlwaysOpen" : true
+      }
+    },
+    "name" : "01_ControlWidget",
+    "resources" : null,
+    "assignedCustomers" : null,
+    "externalId" : null,
+    "id" : {
+      "entityType" : "DASHBOARD",
+      "id" : "ef5f65f0-6a2b-11f0-a6e7-ff9df177698d"
+    }
+  },
+  "relations" : [ ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "entityType" : "WIDGET_TYPE",
+  "entity" : {
+    "fqn" : "test01",
+    "name" : "Test01",
+    "deprecated" : false,
+    "image" : null,
+    "description" : null,
+    "descriptor" : {
+      "type" : "latest",
+      "sizeX" : 4,
+      "sizeY" : 2,
+      "resources" : [ ],
+      "templateHtml" : "<form #rpcForm=\"ngForm\" (submit)=\"sendCommand()\">\r\n  <div class=\"mat-content mat-padding flex flex-col\">\r\n    <mat-label>Set value (Phase_A)</mat-label>\r\n    <mat-form-field class=\"example-margin example-width\">\r\n      <input matInput type=\"number\" [(ngModel)]=\"rpcParams1\" name=\"rpcParams1\">\r\n    </mat-form-field>\r\n\r\n    <div class=\"example-label-container\">\r\n      <label class=\"example-value-label\">{{slider.value}} %</label>\r\n    </div>\r\n\r\n    <mat-slider\r\n      class=\"example-margin\"\r\n      [max]=\"100\"\r\n      [min]=\"0\"\r\n      [step]=\"1\"\r\n      [discrete]=\"true\"\r\n      [showTickMarks]=\"false\">\r\n      <input matSliderThumb [(ngModel)]=\"rpcParams1\" #slider name=\"rpcParams1\">\r\n    </mat-slider>\r\n\r\n    <div class=\"mat-padding\">\r\n      <button mat-raised-button color=\"primary\" type=\"submit\">\r\n        Send RPC command\r\n      </button>\r\n    </div>\r\n\r\n    <label>RPC Response:</label>\r\n    <div style=\"width: 100%; height: 100px; border: solid 1px gray;\"\r\n         [innerHTML]=\"rpcCommandResponse\"></div>\r\n  </div>\r\n</form>\r\n",
+      "templateCss" : "",
+      "controllerScript" : "self.onInit = function() {\r\n    self.ctx.$scope.sendCommand = function() {\r\n        if (!self.ctx.settings.Key01) {\r\n            console.warn(\"⚠️ Chưa cấu hình giá trị Key01 trong Data Key Settings Form\");\r\n        }\r\n        const rpcMethod1 = self.ctx.settings.Key01 || 'Phase_A';\r\n        self.ctx.$scope.datasources = self.ctx.defaultSubscription.datasources;\r\n        self.ctx.$scope.data = self.ctx.defaultSubscription.data;\r\n        \r\n        console.log(\"datasources:\",self.ctx.$scope.datasources);\r\n        console.log(\"settings:\",self.ctx.settings);\r\n        console.log(\"data:\",self.ctx.$scope.data);\r\n        const rpcParams1 = self.ctx.$scope.rpcParams1;  // giá trị lấy từ slider\r\n        const timeout = self.ctx.settings.requestTimeout || 5000;\r\n        const oneWay = self.ctx.settings.oneWayElseTwoWay || false;\r\n        console.log(\"rpcMethod1:\",rpcMethod1,\"rpcParams1:\",rpcParams1);\r\n        let commandObservable;\r\n        if (oneWay) {\r\n            commandObservable = self.ctx.controlApi.sendOneWayCommand(rpcMethod1, rpcParams1, timeout);\r\n        } else {\r\n            commandObservable = self.ctx.controlApi.sendTwoWayCommand(rpcMethod1, rpcParams1, timeout);\r\n        }\r\n\r\n        commandObservable.subscribe(\r\n            function(response) {\r\n                self.ctx.$scope.rpcCommandResponse = oneWay\r\n                    ? \"Command sent (one-way). No response expected.\"\r\n                    : \"Response from device:<br>\" + JSON.stringify(response, null, 2);\r\n                self.ctx.detectChanges();\r\n            },\r\n            function(error) {\r\n                self.ctx.$scope.rpcCommandResponse = \"Error:<br>Status: \" + error.status + \"<br>Status text: \" + error.statusText;\r\n                self.ctx.detectChanges();\r\n            }\r\n        );\r\n    };\r\n};\r\n\r\nself.typeParameters = function() {\r\n    return {\r\n        previewWidth: '320px',\r\n        previewHeight: '180px',\r\n        embedTitlePanel: true\r\n    };\r\n};\r\n\r\nself.onDestroy = function() {};\r\n",
+      "settingsForm" : [ {
+        "id" : "oneWayElseTwoWay",
+        "name" : "Is One Way Command",
+        "type" : "switch",
+        "default" : false,
+        "required" : false
+      }, {
+        "id" : "requestTimeout",
+        "name" : "RPC request timeout",
+        "type" : "number",
+        "default" : 5000,
+        "required" : false
+      } ],
+      "dataKeySettingsForm" : [ {
+        "id" : "K01",
+        "name" : "Phase_A",
+        "hint" : "Hint_A",
+        "group" : "Group_A",
+        "type" : "number",
+        "default" : 10,
+        "min" : 0,
+        "max" : 1000,
+        "step" : 1
+      }, {
+        "id" : "K02",
+        "name" : "Phase_B",
+        "hint" : "Hint_B",
+        "group" : "Group_B",
+        "type" : "number",
+        "default" : 20,
+        "min" : 0,
+        "max" : 1000,
+        "step" : 1
+      }, {
+        "id" : "K03",
+        "name" : "Phase_C",
+        "hint" : "Hint_C",
+        "group" : "Group_C",
+        "type" : "number",
+        "default" : 30,
+        "min" : 0,
+        "max" : 1000,
+        "step" : 1
+      } ],
+      "settingsDirective" : "tb-time-series-chart-widget-settings",
+      "dataKeySettingsDirective" : "tb-time-series-chart-key-settings",
+      "hasBasicMode" : true,
+      "basicModeDirective" : "tb-time-series-chart-basic-config",
+      "defaultConfig" : "{\"targetDeviceAliases\":[],\"showTitle\":true,\"backgroundColor\":\"#fff\",\"color\":\"rgba(0, 0, 0, 0.87)\",\"padding\":\"0px\",\"settings\":{\"parseGpioStatusFunction\":\"return body[pin] === true;\",\"gpioStatusChangeRequest\":{\"method\":\"setGpioStatus\",\"paramsBody\":\"{\\n   \\\"pin\\\": \\\"{$pin}\\\",\\n   \\\"enabled\\\": \\\"{$enabled}\\\"\\n}\"},\"requestTimeout\":500,\"switchPanelBackgroundColor\":\"#b71c1c\",\"gpioStatusRequest\":{\"method\":\"getGpioStatus\",\"paramsBody\":\"{}\"},\"gpioList\":[{\"pin\":1,\"label\":\"GPIO 1\",\"row\":0,\"col\":0,\"_uniqueKey\":0},{\"pin\":2,\"label\":\"GPIO 2\",\"row\":0,\"col\":1,\"_uniqueKey\":1},{\"pin\":3,\"label\":\"GPIO 3\",\"row\":1,\"col\":0,\"_uniqueKey\":2}]},\"title\":\"Basic GPIO Control\",\"datasources\":[],\"timewindow\":{\"realtime\":{\"timewindowMs\":60000}}}"
+    },
+    "externalId" : null,
+    "resources" : null,
+    "id" : {
+      "entityType" : "WIDGET_TYPE",
+      "id" : "2ec1dbc0-6a2b-11f0-a6e7-ff9df177698d"
+    },
+    "scada" : false,
+    "tags" : [ "control" ]
+  },
+  "relations" : [ ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ ]
+  }
+}

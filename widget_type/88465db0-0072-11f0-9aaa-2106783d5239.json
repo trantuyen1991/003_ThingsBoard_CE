@@ -1,0 +1,35 @@
+{
+  "entityType" : "WIDGET_TYPE",
+  "entity" : {
+    "fqn" : "ttc_formfield",
+    "name" : "TTC_FormField",
+    "deprecated" : false,
+    "image" : null,
+    "description" : null,
+    "descriptor" : {
+      "type" : "rpc",
+      "sizeX" : 8.5,
+      "sizeY" : 5.5,
+      "resources" : [ ],
+      "templateHtml" : "<form #rpcForm=\"ngForm\" (submit)=\"sendCommand()\">\r\n    <div class=\"mat-content mat-padding flex flex-col\">\r\n        <!-- RPC Methods -->\r\n        <mat-form-field class=\"mat-block\">\r\n            <mat-label>RPC Methods</mat-label>\r\n            <input matInput required name=\"rpcMethod1\" #rpcMethodField1=\"ngModel\" [(ngModel)]=\"rpcMethod1\" placeholder=\"Method 1\" />\r\n            <input matInput required name=\"rpcMethod2\" #rpcMethodField2=\"ngModel\" [(ngModel)]=\"rpcMethod2\" placeholder=\"Method 2\" />\r\n        </mat-form-field>\r\n\r\n        <!-- RPC Params -->\r\n        <mat-form-field class=\"mat-block\">\r\n            <mat-label>RPC Params</mat-label>\r\n            <input matInput required name=\"rpcParams1\" #rpcParamsField1=\"ngModel\" [(ngModel)]=\"rpcParams1\" placeholder=\"Parameter 1\" />\r\n            <input matInput required name=\"rpcParams2\" #rpcParamsField2=\"ngModel\" [(ngModel)]=\"rpcParams2\" placeholder=\"Parameter 2\" />\r\n        </mat-form-field>\r\n\r\n        <!-- Submit Button -->\r\n        <button mat-raised-button color=\"primary\" type=\"submit\">\r\n            Send RPC command\r\n        </button>\r\n\r\n        <!-- Response Output -->\r\n        <label>RPC command response:</label>\r\n        <div style=\"width: 100%; height: 100px; border: solid 2px gray;\" [innerHTML]=\"rpcCommandResponse\"></div>\r\n    </div>\r\n</form>\r\n",
+      "templateCss" : "",
+      "controllerScript" : "self.onInit = function() {\r\n    \r\n    self.ctx.$scope.sendCommand = function() {\r\n        var rpcMethod1 = self.ctx.$scope.rpcMethod1;\r\n        var rpcParams1 = self.ctx.$scope.rpcParams1;\r\n        var rpcMethod2 = self.ctx.$scope.rpcMethod2;\r\n        var rpcParams2 = self.ctx.$scope.rpcParams2;\r\n        var timeout = self.ctx.settings.requestTimeout;\r\n        var oneWayElseTwoWay = self.ctx.settings.oneWayElseTwoWay ? true : false;\r\n\r\n        var commandObservable;\r\n        var rpcRequests = [\r\n            {\r\n                method: rpcMethod1,\r\n                params: rpcParams1\r\n            },\r\n            {\r\n                method: rpcMethod2,\r\n                params: rpcParams2\r\n            }\r\n        ];\r\n        // Check if sending as One-Way or Two-Way\r\n        //if (oneWayElseTwoWay) {\r\n        //    commandObservable = self.ctx.controlApi.sendOneWayCommandBatch(rpcRequests, timeout);\r\n        //} else {\r\n        //    commandObservable = self.ctx.controlApi.sendTwoWayCommandBatch(rpcRequests, timeout);\r\n        //}\r\n        if (oneWayElseTwoWay) {\r\n            commandObservable = self.ctx.controlApi.sendOneWayCommand(rpcMethod1, rpcParams1, timeout);\r\n            commandObservable = self.ctx.controlApi.sendOneWayCommand(rpcMethod2, rpcParams2, timeout);\r\n        } else {\r\n            commandObservable = self.ctx.controlApi.sendTwoWayCommand(rpcMethod1, rpcParams1, timeout);\r\n            commandObservable = self.ctx.controlApi.sendTwoWayCommand(rpcMethod2, rpcParams2, timeout);\r\n        }\r\n        commandObservable.subscribe(\r\n            function (response) {\r\n                if (oneWayElseTwoWay) {\r\n                    self.ctx.$scope.rpcCommandResponse = \"Command was successfully received by device.<br> No response body because of one way command mode.\";\r\n                } else {\r\n                    self.ctx.$scope.rpcCommandResponse = \"Response from device:<br>\";                    \r\n                    self.ctx.$scope.rpcCommandResponse += JSON.stringify(response, undefined, 2);\r\n                }\r\n                self.ctx.detectChanges();\r\n            },\r\n            function (rejection) {\r\n                self.ctx.$scope.rpcCommandResponse = \"Failed to send command to the device:<br>\"\r\n                self.ctx.$scope.rpcCommandResponse += \"Status: \" + rejection.status + \"<br>\";\r\n                self.ctx.$scope.rpcCommandResponse += \"Status text: '\" + rejection.statusText + \"'\";\r\n                self.ctx.detectChanges();\r\n            }\r\n            \r\n        );\r\n    }\r\n    \r\n}\r\n",
+      "settingsSchema" : "{\r\n    \"schema\": {\r\n        \"type\": \"object\",\r\n        \"title\": \"Settings\",\r\n        \"properties\": {\r\n            \"oneWayElseTwoWay\": {\r\n                \"title\": \"Is One Way Command\",\r\n                \"type\": \"boolean\",\r\n                \"default\": true\r\n            },\r\n            \"requestTimeout\": {\r\n                \"title\": \"RPC request timeout\",\r\n                \"type\": \"number\",\r\n                \"default\": 5000\r\n            }\r\n        },\r\n        \"required\": []\r\n    },\r\n    \"form\": [\r\n        \"oneWayElseTwoWay\",\r\n        \"requestTimeout\"\r\n    ]\r\n}\r\n",
+      "dataKeySettingsSchema" : "{}\n",
+      "settingsDirective" : "tb-gpio-control-widget-settings",
+      "defaultConfig" : "{\"targetDeviceAliases\":[],\"showTitle\":true,\"backgroundColor\":\"#fff\",\"color\":\"rgba(0, 0, 0, 0.87)\",\"padding\":\"0px\",\"settings\":{\"parseGpioStatusFunction\":\"return body[pin] === true;\",\"gpioStatusChangeRequest\":{\"method\":\"setGpioStatus\",\"paramsBody\":\"{\\n   \\\"pin\\\": \\\"{$pin}\\\",\\n   \\\"enabled\\\": \\\"{$enabled}\\\"\\n}\"},\"requestTimeout\":500,\"switchPanelBackgroundColor\":\"#b71c1c\",\"gpioStatusRequest\":{\"method\":\"getGpioStatus\",\"paramsBody\":\"{}\"},\"gpioList\":[{\"pin\":1,\"label\":\"GPIO 1\",\"row\":0,\"col\":0,\"_uniqueKey\":0},{\"pin\":2,\"label\":\"GPIO 2\",\"row\":0,\"col\":1,\"_uniqueKey\":1},{\"pin\":3,\"label\":\"GPIO 3\",\"row\":1,\"col\":0,\"_uniqueKey\":2}]},\"title\":\"Basic GPIO Control\"}"
+    },
+    "externalId" : null,
+    "resources" : null,
+    "id" : {
+      "entityType" : "WIDGET_TYPE",
+      "id" : "88465db0-0072-11f0-9aaa-2106783d5239"
+    },
+    "scada" : false,
+    "tags" : null
+  },
+  "relations" : [ ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ ]
+  }
+}

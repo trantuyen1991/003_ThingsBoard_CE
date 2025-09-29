@@ -1,0 +1,90 @@
+{
+  "entityType" : "WIDGET_TYPE",
+  "entity" : {
+    "fqn" : "ttc_ct01",
+    "name" : "TTC_CT01",
+    "deprecated" : false,
+    "image" : null,
+    "description" : null,
+    "descriptor" : {
+      "type" : "rpc",
+      "sizeX" : 4,
+      "sizeY" : 2,
+      "resources" : [ ],
+      "templateHtml" : "<form (submit)=\"sendCommand()\">\r\n  <div class=\"mat-content mat-padding\">\r\n    <button mat-raised-button color=\"primary\" type=\"submit\">Test Log</button>\r\n  </div>\r\n</form>\r\n",
+      "templateCss" : "",
+      "controllerScript" : "self.onInit = function () {\r\n    self.ctx.$scope.sendCommand = function () {\r\n        const keyId = 'Key01'; // ID bạn đặt khi Add property trong tab Data key settings form\r\n        const config = self.ctx.settings[keyId];\r\n        console.log(\"📦 DataKey Config:\", self.ctx.settings);\r\n        if (!config) {\r\n            console.warn(\"⚠️ DataKey với ID '\" + keyId + \"' chưa được cấu hình.\");\r\n            return;\r\n        }\r\n\r\n        console.log(\"📦 DataKey Config:\", config);\r\n        console.log(\"🔑 RPC Method:\", config.rpcMethod);\r\n        console.log(\"🧮 Scale:\", config.scale);\r\n\r\n        // (Giả lập) RPC call nếu cần\r\n        // const method = config.rpcMethod || 'Default_Method';\r\n        // const value = (sliderVal * config.scale);\r\n    };\r\n};\r\n\r\nself.getDataKeySettingsForm = function () {\r\n    return [\r\n        {\r\n            id: 'rpcMethod',\r\n            name: 'RPC Method Name',\r\n            type: 'text',\r\n            defaultValue: 'Phase_X'\r\n        },\r\n        {\r\n            id: 'scale',\r\n            name: 'Scale factor',\r\n            type: 'number',\r\n            defaultValue: 1\r\n        }\r\n    ];\r\n};\r\n",
+      "settingsForm" : [ {
+        "id" : "oneWayElseTwoWay",
+        "name" : "Is One Way Command",
+        "type" : "switch",
+        "default" : false,
+        "required" : false
+      }, {
+        "id" : "requestTimeout",
+        "name" : "RPC request timeout",
+        "type" : "number",
+        "default" : 5000,
+        "required" : false
+      }, {
+        "id" : "K03",
+        "name" : "Phase_C",
+        "type" : "number",
+        "default" : 50,
+        "required" : false
+      }, {
+        "id" : "K02",
+        "name" : "Phase_B",
+        "type" : "number",
+        "default" : 20,
+        "required" : false
+      } ],
+      "dataKeySettingsForm" : [ {
+        "id" : "K01",
+        "name" : "Phase_A",
+        "hint" : "Hint_A",
+        "group" : "Group_A",
+        "type" : "number",
+        "default" : 10,
+        "min" : 0,
+        "max" : 1000,
+        "step" : 1
+      }, {
+        "id" : "K02",
+        "name" : "Phase_B",
+        "hint" : "Hint_B",
+        "group" : "Group_B",
+        "type" : "number",
+        "default" : 20,
+        "min" : 0,
+        "max" : 1000,
+        "step" : 1
+      }, {
+        "id" : "K03",
+        "name" : "Phase_C",
+        "hint" : "Hint_C",
+        "group" : "Group_C",
+        "type" : "number",
+        "default" : 30,
+        "min" : 0,
+        "max" : 1000,
+        "step" : 1
+      } ],
+      "settingsDirective" : "",
+      "hasBasicMode" : true,
+      "defaultConfig" : "{\"targetDeviceAliases\":[],\"showTitle\":true,\"backgroundColor\":\"#fff\",\"color\":\"rgba(0, 0, 0, 0.87)\",\"padding\":\"0px\",\"settings\":{\"parseGpioStatusFunction\":\"return body[pin] === true;\",\"gpioStatusChangeRequest\":{\"method\":\"setGpioStatus\",\"paramsBody\":\"{\\n   \\\"pin\\\": \\\"{$pin}\\\",\\n   \\\"enabled\\\": \\\"{$enabled}\\\"\\n}\"},\"requestTimeout\":500,\"switchPanelBackgroundColor\":\"#b71c1c\",\"gpioStatusRequest\":{\"method\":\"getGpioStatus\",\"paramsBody\":\"{}\"},\"gpioList\":[{\"pin\":1,\"label\":\"GPIO 1\",\"row\":0,\"col\":0,\"_uniqueKey\":0},{\"pin\":2,\"label\":\"GPIO 2\",\"row\":0,\"col\":1,\"_uniqueKey\":1},{\"pin\":3,\"label\":\"GPIO 3\",\"row\":1,\"col\":0,\"_uniqueKey\":2}]},\"title\":\"Basic GPIO Control\"}"
+    },
+    "externalId" : null,
+    "resources" : null,
+    "id" : {
+      "entityType" : "WIDGET_TYPE",
+      "id" : "6e5d0ea0-6a47-11f0-a6e7-ff9df177698d"
+    },
+    "scada" : false,
+    "tags" : null
+  },
+  "relations" : [ ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ ]
+  }
+}

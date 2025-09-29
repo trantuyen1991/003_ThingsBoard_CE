@@ -1,0 +1,74 @@
+{
+  "entityType" : "DEVICE",
+  "entity" : {
+    "additionalInfo" : {
+      "gateway" : true
+    },
+    "customerId" : {
+      "entityType" : "CUSTOMER",
+      "id" : "13814000-1dd2-11b2-8080-808080808080"
+    },
+    "deviceData" : {
+      "configuration" : {
+        "type" : "DEFAULT"
+      },
+      "transportConfiguration" : {
+        "type" : "DEFAULT"
+      }
+    },
+    "deviceProfileId" : {
+      "entityType" : "DEVICE_PROFILE",
+      "id" : "b84f29c0-6a02-11f0-8024-cb5fb8512124"
+    },
+    "externalId" : null,
+    "firmwareId" : null,
+    "id" : {
+      "entityType" : "DEVICE",
+      "id" : "936ff700-9d48-11f0-850a-d7831dd0ec51"
+    },
+    "label" : "",
+    "name" : "OEE_Gateway",
+    "softwareId" : null,
+    "type" : "Default"
+  },
+  "credentials" : {
+    "credentialsId" : "at3jvXQmTp2VUive32gq",
+    "credentialsType" : "ACCESS_TOKEN",
+    "credentialsValue" : null
+  },
+  "relations" : [ {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "EDGE",
+      "id" : "81271ca0-9d1a-11f0-aa25-b717be2261f8"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "936ff700-9d48-11f0-850a-d7831dd0ec51"
+    },
+    "type" : "ManagedByEdge",
+    "typeGroup" : "COMMON",
+    "version" : 16781
+  } ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ {
+      "booleanValue" : false,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "active",
+      "lastUpdateTs" : 1759160185230,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "inactivityAlarmTime",
+      "lastUpdateTs" : 1759160185228,
+      "longValue" : 1759160185228,
+      "strValue" : null
+    } ],
+    "SHARED_SCOPE" : [ ]
+  },
+  "calculatedFields" : [ ]
+}

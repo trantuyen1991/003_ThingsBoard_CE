@@ -1,0 +1,234 @@
+{
+  "entityType" : "DEVICE",
+  "entity" : {
+    "additionalInfo" : {
+      "gateway" : true
+    },
+    "customerId" : {
+      "entityType" : "CUSTOMER",
+      "id" : "13814000-1dd2-11b2-8080-808080808080"
+    },
+    "deviceData" : {
+      "configuration" : {
+        "type" : "DEFAULT"
+      },
+      "transportConfiguration" : {
+        "type" : "DEFAULT"
+      }
+    },
+    "deviceProfileId" : {
+      "entityType" : "DEVICE_PROFILE",
+      "id" : "0d8d9de0-f794-11ef-98d3-970a03318b0b"
+    },
+    "externalId" : null,
+    "firmwareId" : null,
+    "id" : {
+      "entityType" : "DEVICE",
+      "id" : "df5b1d90-f7b0-11ef-b1f0-59b9017a5ab3"
+    },
+    "label" : "",
+    "name" : "TTC_Gateway01",
+    "softwareId" : null,
+    "type" : "default"
+  },
+  "credentials" : {
+    "credentialsId" : "vLHwg1oxb3ZYLBWGeIHa",
+    "credentialsType" : "ACCESS_TOKEN",
+    "credentialsValue" : null
+  },
+  "relations" : [ {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "df5b1d90-f7b0-11ef-b1f0-59b9017a5ab3"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "801f41f0-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 47
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "df5b1d90-f7b0-11ef-b1f0-59b9017a5ab3"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "804e4130-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 48
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "df5b1d90-f7b0-11ef-b1f0-59b9017a5ab3"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "80a11c20-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 49
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "df5b1d90-f7b0-11ef-b1f0-59b9017a5ab3"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "80e57820-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 50
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "df5b1d90-f7b0-11ef-b1f0-59b9017a5ab3"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "8132d4d0-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 51
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "df5b1d90-f7b0-11ef-b1f0-59b9017a5ab3"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "817498c0-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 52
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "df5b1d90-f7b0-11ef-b1f0-59b9017a5ab3"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "81ab1210-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 53
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "df5b1d90-f7b0-11ef-b1f0-59b9017a5ab3"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "695c27f0-007b-11f0-9aaa-2106783d5239"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 16627
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "df5b1d90-f7b0-11ef-b1f0-59b9017a5ab3"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "7fe08b40-f7b8-11ef-b1f0-59b9017a5ab3"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 46
+  } ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ {
+      "booleanValue" : false,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "active",
+      "lastUpdateTs" : 1753519415185,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : "[]",
+      "key" : "inactive_connectors",
+      "lastUpdateTs" : 1741919049218,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "inactivityAlarmTime",
+      "lastUpdateTs" : 1753519414009,
+      "longValue" : 1753519414009,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastActivityTime",
+      "lastUpdateTs" : 1743320956039,
+      "longValue" : 1743320953816,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastConnectTime",
+      "lastUpdateTs" : 1743318875800,
+      "longValue" : 1743318875799,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "lastDisconnectTime",
+      "lastUpdateTs" : 1743320957054,
+      "longValue" : 1743320957054,
+      "strValue" : null
+    } ],
+    "SHARED_SCOPE" : [ {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : "{\"mode\":\"advanced\",\"name\":\"MODBUS_TCP\",\"type\":\"modbus\",\"enableRemoteLogging\":false,\"logLevel\":\"INFO\",\"configuration\":\"modbusTcp.json\",\"configurationJson\":{\"master\":{\"slaves\":[{\"host\":\"192.168.40.10\",\"port\":502,\"method\":\"socket\",\"unitId\":91,\"deviceName\":\"MODBUS_TCP91\",\"deviceType\":\"MOBUS_TCP_SLAVE\",\"timeout\":35,\"byteOrder\":\"BIG\",\"wordOrder\":\"BIG\",\"retries\":true,\"retryOnEmpty\":true,\"retryOnInvalid\":true,\"pollPeriod\":500,\"connectAttemptTimeMs\":500,\"connectAttemptCount\":5,\"waitAfterFailedAttemptsMs\":30000,\"reportStrategy\":{\"type\":\"ON_CHANGE_OR_REPORT_PERIOD\",\"reportPeriod\":500},\"type\":\"tcp\",\"attributes\":[],\"timeseries\":[{\"tag\":\"nFb_Current\",\"type\":\"16int\",\"address\":0,\"objectsCount\":1,\"functionCode\":3},{\"tag\":\"bFb_Enable\",\"type\":\"bits\",\"address\":1,\"objectsCount\":1,\"functionCode\":1,\"bitTargetType\":\"bool\"}],\"attributeUpdates\":[],\"rpc\":[{\"tag\":\"nSp_Current\",\"type\":\"16int\",\"address\":0,\"objectsCount\":1,\"functionCode\":6},{\"tag\":\"bCm_Enable\",\"type\":\"bits\",\"address\":1,\"objectsCount\":1,\"functionCode\":5,\"bitTargetType\":\"bool\"}]}]},\"name\":\"MODBUS_TCP\",\"id\":\"39a0f719-48f3-4359-983d-497926460567\",\"logLevel\":\"INFO\",\"enableRemoteLogging\":false,\"configVersion\":\"3.7.0\",\"reportStrategy\":{\"type\":\"ON_CHANGE\"}},\"configVersion\":\"3.7.0\",\"ts\":1741925209319}",
+      "key" : "MODBUS_TCP",
+      "lastUpdateTs" : 1741925209138,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : "{\"mode\":\"advanced\",\"name\":\"OPC_ECU\",\"type\":\"opcua\",\"logLevel\":\"INFO\",\"configuration\":\"opcEcu.json\",\"configurationJson\":{\"server\":{\"url\":\"opc.tcp://192.168.1.25:4840\",\"timeoutInMillis\":10000,\"scanPeriodInMillis\":5000,\"pollPeriodInMillis\":5000,\"enableSubscriptions\":true,\"subCheckPeriodInMillis\":100,\"showMap\":false,\"security\":\"Basic128Rsa15\",\"identity\":{\"type\":\"anonymous\"}},\"mapping\":[{\"deviceNodePattern\":\"Root\\\\.Objects\\\\._00_GP\\\\._01_Axis_X\",\"deviceNodeSource\":\"path\",\"deviceInfo\":{\"deviceNameExpression\":\"OPC_ECU_X\",\"deviceNameExpressionSource\":\"constant\",\"deviceProfileExpression\":\"default\",\"deviceProfileExpressionSource\":\"constant\"},\"timeseries\":[{\"key\":\"bFb_X_Move_FWD\",\"type\":\"identifier\",\"value\":\"ns=2;s=_00_GP._01_Axis_X.PanelPC:bFb_X_Move_FWD\"},{\"key\":\"bFb_X_Move_REV\",\"type\":\"identifier\",\"value\":\"ns=2;s=_00_GP._01_Axis_X.PanelPC:bFb_X_Move_REV\"}]},{\"deviceNodePattern\":\"Root\\\\.Objects\\\\._00_GP\\\\._02_Axis_Z\",\"deviceNodeSource\":\"path\",\"deviceInfo\":{\"deviceNameExpression\":\"OPC_ECU_Z\",\"deviceNameExpressionSource\":\"constant\",\"deviceProfileExpression\":\"default\",\"deviceProfileExpressionSource\":\"constant\"},\"timeseries\":[{\"key\":\"bFb_Z_Move_FWD\",\"type\":\"identifier\",\"value\":\"ns=2;s=_00_GP._02_Axis_Z.PanelPC:bFb_Z_Move_FWD\"},{\"key\":\"bFb_Z_Move_REV\",\"type\":\"identifier\",\"value\":\"ns=2;s=_00_GP._02_Axis_Z.PanelPC:bFb_Z_Move_REV\"}]},{\"deviceNodePattern\":\"Root\\\\.Objects\\\\._00_GP\",\"deviceNodeSource\":\"path\",\"deviceInfo\":{\"deviceNameExpression\":\"OPC_ECU_GP_COM\",\"deviceNameExpressionSource\":\"constant\",\"deviceProfileExpression\":\"default\",\"deviceProfileExpressionSource\":\"constant\"},\"timeseries\":[{\"key\":\"G1_nFb_Alarm\",\"type\":\"identifier\",\"value\":\"ns=2;s=_00_GP.C:G1_nFb_Alarm\"},{\"key\":\"G2_nFb_Alarm\",\"type\":\"identifier\",\"value\":\"ns=2;s=_00_GP.C:G2_nFb_Alarm\"},{\"key\":\"G3_nFb_Alarm\",\"type\":\"identifier\",\"value\":\"ns=2;s=_00_GP.C:G3_nFb_Alarm\"},{\"key\":\"G4_nFb_Alarm\",\"type\":\"identifier\",\"value\":\"ns=2;s=_00_GP.C:G4_nFb_Alarm\"},{\"key\":\"G5_nFb_Alarm\",\"type\":\"identifier\",\"value\":\"ns=2;s=_00_GP.C:G5_nFb_Alarm\"},{\"key\":\"G6_nFb_Alarm\",\"type\":\"identifier\",\"value\":\"ns=2;s=_00_GP.C:G6_nFb_Alarm\"},{\"key\":\"G7_nFb_Alarm\",\"type\":\"identifier\",\"value\":\"ns=2;s=_00_GP.C:G7_nFb_Alarm\"},{\"key\":\"bCmd_Pause\",\"type\":\"identifier\",\"value\":\"ns=2;s=_00_GP.PanelPC:bCmd_Pause\"},{\"key\":\"bCmd_Reset\",\"type\":\"identifier\",\"value\":\"ns=2;s=_00_GP.PanelPC:bCmd_Reset\"},{\"key\":\"bFb_AutoRunning\",\"type\":\"identifier\",\"value\":\"ns=2;s=_00_GP.PanelPC:bFb_AutoRunning\"},{\"key\":\"bFb_ControlMode\",\"type\":\"identifier\",\"value\":\"ns=2;s=_00_GP.PanelPC:bFb_ControlMode\"},{\"key\":\"bFb_Error\",\"type\":\"identifier\",\"value\":\"ns=2;s=_00_GP.PanelPC:bFb_Error\"}]},{\"deviceNodePattern\":\"Root\\\\.Objects\\\\._01_PD\",\"deviceNodeSource\":\"path\",\"deviceInfo\":{\"deviceNameExpression\":\"OPC_ECU_PD_COM\",\"deviceNameExpressionSource\":\"constant\",\"deviceProfileExpression\":\"default\",\"deviceProfileExpressionSource\":\"constant\"},\"timeseries\":[{\"key\":\"nFb_Total_Error\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD.C:PD_nFb_Total_Error\"},{\"key\":\"bFb_AutoRunning\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD.C:PD_bFb_AutoRunning\"},{\"key\":\"bFb_Error\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD.C:PD_bFb_Error\"},{\"key\":\"bFb_Mode\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD.C:PD_bFb_Mode\"},{\"key\":\"bFb_ReadyForGripper\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD.C:PD_bFb_ReadyForGripper\"},{\"key\":\"nFb_Alarm\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD.C:PD_nFb_Alarm\"},{\"key\":\"nFb_MachineStaus\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD.C:PD_nFb_MachineStaus\"},{\"key\":\"nFb_ProcessIndicator\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD.C:PD_nFb_ProcessIndicator\"},{\"key\":\"nFb_TotalPallet\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD.C:PD_nFb_TotalPallet\"}]},{\"deviceNodePattern\":\"Root\\\\.Objects\\\\._01_PD\\\\._01_CV\",\"deviceNodeSource\":\"path\",\"deviceInfo\":{\"deviceNameExpression\":\"OPC_ECU_PD_CV\",\"deviceNameExpressionSource\":\"constant\",\"deviceProfileExpression\":\"default\",\"deviceProfileExpressionSource\":\"constant\"},\"timeseries\":[{\"key\":\"nFb_FaultCode\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD._01_CV.20_CV:nFb_FaultCode\"},{\"key\":\"nFb_OutputCurrent\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD._01_CV.20_CV:nFb_OutputCurrent\"},{\"key\":\"nFb_OutputFre\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD._01_CV.20_CV:nFb_OutputFre\"},{\"key\":\"nFb_StatusWord\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD._01_CV.20_CV:nFb_StatusWord\"},{\"key\":\"nSp_ReferenceFre\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD._01_CV.20_CV:nSp_ReferenceFre\"},{\"key\":\"bFb_Error\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD._01_CV.C:PD_Cv_bFb_Error\"},{\"key\":\"bFb_Running\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD._01_CV.C:PD_Cv_bFb_Running\"}]},{\"deviceNodePattern\":\"Root\\\\.Objects\\\\._01_PD\\\\._02_Cy_Lifter\",\"deviceNodeSource\":\"path\",\"deviceInfo\":{\"deviceNameExpression\":\"OPC_ECU_PD_CY_LIFT\",\"deviceNameExpressionSource\":\"constant\",\"deviceProfileExpression\":\"default\",\"deviceProfileExpressionSource\":\"constant\"},\"timeseries\":[{\"key\":\"nFb_ErrorCount\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD._02_Cy_Lifter.C:PD_Cy_Lift_nFb_ErrorCount\"},{\"key\":\"nFb_OperateCount\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD._02_Cy_Lifter.C:PD_Cy_Lift_nFb_OperateCount\"},{\"key\":\"nFb_Status\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD._02_Cy_Lifter.C:PD_Cy_Lift_nFb_Status\"}]},{\"deviceNodePattern\":\"Root\\\\.Objects\\\\._01_PD\\\\._03_Cy_Clamper\",\"deviceNodeSource\":\"path\",\"deviceInfo\":{\"deviceNameExpression\":\"OPC_ECU_PD_CY_CLAMP\",\"deviceNameExpressionSource\":\"constant\",\"deviceProfileExpression\":\"default\",\"deviceProfileExpressionSource\":\"constant\"},\"timeseries\":[{\"key\":\"nFb_ErrorCount\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD._03_Cy_Clamper.C:PD_Cy_Clamp_nFb_ErrorCount\"},{\"key\":\"nFb_OperateCount\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD._03_Cy_Clamper.C:PD_Cy_Clamp_nFb_OperateCount\"},{\"key\":\"nFb_Status\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD._03_Cy_Clamper.C:PD_Cy_Clamp_nFb_Status\"}]},{\"deviceNodePattern\":\"Root\\\\.Objects\\\\._01_PD\\\\._04_Ss\",\"deviceNodeSource\":\"path\",\"deviceInfo\":{\"deviceNameExpression\":\"OPC_ECU_PD_INPUT\",\"deviceNameExpressionSource\":\"constant\",\"deviceProfileExpression\":\"default\",\"deviceProfileExpressionSource\":\"constant\"},\"timeseries\":[{\"key\":\"fbPb01_Reset\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD._04_Ss.C:PD_fbPb01_Reset\"},{\"key\":\"fbPb02_Estop\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD._04_Ss.C:PD_fbPb02_Estop\"},{\"key\":\"fbPs01_PressureSw\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD._04_Ss.C:PD_fbPs01_PressureSw\"},{\"key\":\"fbSs01_PalletInlet\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD._04_Ss.C:PD_fbSs01_PalletInlet\"},{\"key\":\"fbSs02_PalletOutlet\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD._04_Ss.C:PD_fbSs02_PalletOutlet\"},{\"key\":\"fbSs03_PalletEmpty\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD._04_Ss.C:PD_fbSs03_PalletEmpty\"},{\"key\":\"fbSw01_Auto\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD._04_Ss.C:PD_fbSw01_Auto\"},{\"key\":\"fbSw01_Man\",\"type\":\"identifier\",\"value\":\"ns=2;s=_01_PD._04_Ss.C:PD_fbSw01_Man\"}]}],\"logLevel\":\"INFO\",\"name\":\"OPC_ECU\",\"enableRemoteLogging\":false,\"id\":\"72b37ebd-f9e5-4963-9fc4-5fa059b0ee1c\",\"configVersion\":\"3.7.0\"},\"configVersion\":\"3.7.0\",\"ts\":1740955676099}",
+      "key" : "OPC_ECU",
+      "lastUpdateTs" : 1740955676275,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : "[\"OPC_ECU\",\"MODBUS_TCP\"]",
+      "key" : "active_connectors",
+      "lastUpdateTs" : 1741919049214,
+      "longValue" : null,
+      "strValue" : null
+    } ]
+  },
+  "calculatedFields" : [ ]
+}

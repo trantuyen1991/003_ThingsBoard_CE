@@ -1,0 +1,283 @@
+{
+  "entityType" : "WIDGET_TYPE",
+  "entity" : {
+    "fqn" : "ttc_latestwidget_01",
+    "name" : "TTC_LatestWidget_01",
+    "deprecated" : false,
+    "image" : "tb-image;/api/images/tenant/Blower_LatestWidget.PNG",
+    "description" : null,
+    "descriptor" : {
+      "type" : "latest",
+      "sizeX" : 7.5,
+      "sizeY" : 3,
+      "resources" : [ {
+        "url" : "https://cdnjs.cloudflare.com/ajax/libs/echarts/6.0.0/echarts.min.js"
+      } ],
+      "templateHtml" : "<tb-widget-content>\n<div class=\"device-card\">\n  <div class=\"device-body\">\n    <mat-label style=\"color:{{ctx.settings?.k0_1 || '#333'}}; \n        align-self: start; width: 100%;max-height:15px !important;\">{{ctx.defaultSubscription?.data[6]?.dataKey?.label || 'Speed'}}\n    </mat-label>\n    <div class=\"barChart\" id=\"myBarChart\"></div>\n    <div class=\"kw-circle \" id=\"myChart\"></div>\n    <mat-label style=\"color:{{ctx.settings?.k0_1 || '#333'}}; \n        align-self: start; width: 100%;max-height:15px !important;\">Max\n    </mat-label>\n    <div class=\"minmax \">\n        <div class=\"max\" id=\"maxId01\" \n            style=\"background:linear-gradient(to bottom,{{ctx.settings?.k01?.gradient?.gradient[0] || 'rgb(255, 0, 135)' }}, {{ctx.settings?.k01?.gradient?.gradient[1] || 'rgb(135, 0, 157)'}});\">\n            \n            <span class=\"arrow-up\" style=\"color:{{ctx.settings?.k01_1 || '#fff'}};\">\n                <mat-icon fontIcon=\"{{ctx.settings?.k01_3 || 'bolt'}}\" \n                    style=\"color:{{ctx.settings?.k01_1 || '#fff'}};\">\n                </mat-icon>\n                <mat-label style=\"font-size: 1.0rem;\">\n                    {{ctx.defaultSubscription?.data[0]?.dataKey?.label || Signal-01}}\n                </mat-label> \n            </span>\n            <span class=\"arrow-up\" style=\"color:{{ctx.settings?.k01_1 || '#fff'}}; gap:10px;\">\n                <mat-label style=\"font-size: 1.8rem;\">\n                    {{[max01] != 0 ? [max01] : 0.1}} \n                </mat-label> \n                <mat-label style=\"font-size: 1.0rem;\">\n                    {{ctx.defaultSubscription?.data[0]?.dataKey?.units ||''}} \n                </mat-label> \n            </span>\n            <mat-label style=\"font-size: 0.2.0rem;color:{{ctx.settings?.k01_1 || '#fff'}};\" >\n               {{maxTime01 | date:'dd-MM-yy HH:mm'}} \n            </mat-label> \n        </div>\n        <div class=\"max\" id=\"maxId02\" \n            style=\"background:linear-gradient(to bottom,{{ctx.settings?.k02?.gradient?.gradient[0] || 'rgb(0, 221, 255)' }}, {{ctx.settings?.k02?.gradient?.gradient[1] || 'rgb(77, 119, 255)'}});\">\n            \n            <span class=\"arrow-up\" style=\"color:{{ctx.settings?.k02_1 || '#fff'}};\">\n                <mat-icon fontIcon=\"{{ctx.settings?.k02_3 || 'bolt'}}\" \n                    style=\"color:{{ctx.settings?.k02_1 || '#fff'}};\">\n                </mat-icon>\n                <mat-label style=\"font-size: 1.0rem;\">\n                    {{ctx.defaultSubscription?.data[1]?.dataKey?.label || Signal-01}}\n                </mat-label> \n            </span>\n            <span class=\"arrow-up\" style=\"color:{{ctx.settings?.k02_1 || '#fff'}};\">\n                <mat-label style=\"font-size: 1.8rem;\">\n                    {{[max02] != 0 ? [max02] : 0.1}} \n                </mat-label> \n                <mat-label style=\"font-size: 1.0rem;\">\n                    {{ctx.defaultSubscription?.data[1]?.dataKey?.units ||''}} \n                </mat-label> \n            </span>\n            <mat-label style=\"font-size: 0.2.0rem;color:{{ctx.settings?.k02_1 || '#fff'}};\" >\n               {{ctx.defaultSubscription.data[4]?.data[0]?.[0] | date:'dd-MM-yy HH:mm'}} \n            </mat-label> \n        </div>\n        \n        <div class=\"max\" id=\"maxId03\" \n            style=\"background:linear-gradient(to bottom,{{ctx.settings?.k03?.gradient?.gradient[0] || 'rgb(128, 255, 165)' }}, {{ctx.settings?.k03?.gradient?.gradient[1] || 'rgb(1, 191, 236)'}});\">\n            \n            <span class=\"arrow-up\" style=\"color:{{ctx.settings?.k03_1 || '#fff'}};\">\n                <mat-icon fontIcon=\"{{ctx.settings?.k03_3 || 'bolt'}}\" \n                    style=\"color:{{ctx.settings?.k03_1 || '#fff'}};\">\n                </mat-icon>\n                <mat-label style=\"font-size: 1.0rem;\">\n                    {{ctx.defaultSubscription?.data[2]?.dataKey?.label || Signal-01}}\n                </mat-label> \n            </span>\n            <span class=\"arrow-up\" style=\"color:{{ctx.settings?.k03_1 || '#fff'}};\">\n                <mat-label style=\"font-size: 1.8rem;\">\n                    {{[max03] != 0 ? [max03] : 0.1}} \n                </mat-label> \n                <mat-label style=\"font-size: 1.0rem;\">\n                    {{ctx.defaultSubscription?.data[2]?.dataKey?.units ||''}} \n                </mat-label> \n            </span>\n            <mat-label style=\"font-size: 0.2.0rem;color:{{ctx.settings?.k03_1 || '#fff'}};\" >\n               {{ctx.defaultSubscription.data[5]?.data[0]?.[0] | date:'dd-MM-yy HH:mm'}} \n            </mat-label> \n        </div>\n\n    </div>\n  </div>\n</div>\n</tb-widget-content>\n",
+      "templateCss" : "/*div {*/\r\n/*  outline: 1px solid red;*/\r\n/*}*/\r\n/*tb-widget-content{*/\r\n/*    width: 100%;*/\r\n/*    height: 100%;*/\r\n/*    background-color: transparent;*/\r\n/*    border-radius: 12px;*/\r\n/*    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);*/\r\n/*    display: flex;*/\r\n/*    flex-direction: row;*/\r\n/*    justify-content: center;*/\r\n/*    align-items: flex-start;*/\r\n/*}*/\r\n/*.device-card {*/\r\n/*    max-width: 900px;*/\r\n/*    width: 100%;*/\r\n/*    height: 100%;*/\r\n/*    background-color: transparent;*/\r\n/*    border-radius: 12px;*/\r\n/*    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);*/\r\n/*    padding: 5px;*/\r\n/*    font-family: Arial, sans-serif;*/\r\n/*    font-size: 14px;*/\r\n\r\n/*    display: flex;*/\r\n/*    flex-direction: column;*/\r\n/*    justify-content: flex-start;*/\r\n    /*align-content: center;*/\r\n    /*align-items: center;*/\r\n/*}*/\r\n\r\n\r\n/*.device-body {*/\r\n/*    width: 100%;*/\r\n/*    height: 100%;*/\r\n/*    display: flex;*/\r\n/*    flex-direction: column;*/\r\n/*    justify-content: flex-start;*/\r\n/*    align-items: stretch;*/\r\n/*    flex-wrap: wrap;*/\r\n/*}*/\r\n\r\n/*.kw-circle {*/\r\n/*    min-width: 400px;*/\r\n/*    min-height: 400px;*/\r\n/*    width: 100%;*/\r\n/*    height: 40%;*/\r\n/*    display: flex;*/\r\n/*    flex-direction: row;*/\r\n/*    justify-content: center;*/\r\n/*    align-items: stretch;*/\r\n/*}*/\r\n\r\n/*.minmax {*/\r\n/*    width: 100%;*/\r\n/*    height: 20%;*/\r\n/*    max-height: 120px;*/\r\n/*    display: flex;*/\r\n/*    flex-direction: row;*/\r\n/*    justify-content: center;*/\r\n/*    align-items: stretch;*/\r\n/*    gap: 5px;*/\r\n    /*font-size: 13px;*/\r\n/*}*/\r\n\r\n/*.max {*/\r\n/*    min-width: 110px;*/\r\n/*    min-height: 100px;*/\r\n/*    height: 100%;*/\r\n/*    border-radius: 5px;*/\r\n/*    display: flex;*/\r\n/*    flex-direction: column;*/\r\n/*    flex-basis: 300px;*/\r\n/*    align-items: center;*/\r\n/*    justify-content: center;*/\r\n/*}*/\r\n\r\ntb-widget-content {\r\n    width: 100%;\r\n    height: 100%;\r\n    background-color: transparent;\r\n    /*border-radius: 12px;*/\r\n    /*box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);*/\r\n    display: flex;\r\n    flex-direction: row;\r\n    justify-content: center;\r\n    align-items: center; /* ✔ Căn giữa toàn bộ widget */\r\n}\r\n\r\n.device-card {\r\n    max-width: 900px;\r\n    width: 100%;\r\n    height: 100%;\r\n    background-color: transparent;\r\n    /*border-radius: 12px;*/\r\n    /*box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);*/\r\n    padding: 5px;\r\n    font-family: Arial, sans-serif;\r\n    font-size: 14px;\r\n    display: flex;\r\n    flex-direction: column;\r\n}\r\n\r\n.device-body {\r\n    width: 100%;\r\n    height: 100%;\r\n    display: flex;\r\n    flex-direction: column;\r\n    justify-content: center;    /* ✔ Căn giữa dọc */\r\n    align-items: center;        /* ✔ Căn giữa ngang */\r\n    flex-grow: 1;\r\n}\r\n.barChart{\r\n    width: 100%;\r\n    /*height: 100%;*/\r\n    flex-grow: 1;               /* ✔ Chiếm khoảng trống còn lại */\r\n    min-height: 45px;          /* ✔ Có kích thước tối thiểu */\r\n    /*min-width: 300px;*/\r\n    max-height: 60px;\r\n    display: flex;\r\n    justify-content: center;\r\n    align-items: center;        /* ✔ Căn tâm biểu đồ */\r\n}\r\n.kw-circle {\r\n    width: 100%;\r\n    flex-grow: 1;               /* ✔ Chiếm khoảng trống còn lại */\r\n    min-height: 350px;          /* ✔ Có kích thước tối thiểu */\r\n    min-width: 350px;\r\n    max-height: 500px;\r\n    display: flex;\r\n    justify-content: center;\r\n    align-items: center;        /* ✔ Căn tâm biểu đồ */\r\n}\r\n\r\n.minmax {\r\n    width: 100%;\r\n    max-height: 120px;\r\n    display: flex;\r\n    flex-direction: row;\r\n    justify-content: center;\r\n    align-items: stretch;\r\n    gap: 5px;\r\n    flex-shrink: 0;             /* ✔ Ngăn không làm nhỏ height widget chính */\r\n}\r\n\r\n.max {\r\n    min-width: 110px;\r\n    min-height: 100px;\r\n    height: 100%;\r\n    border-radius: 5px;\r\n    display: flex;\r\n    flex-direction: column;\r\n    flex-basis: 300px;\r\n    align-items: center;\r\n    justify-content: center;\r\n}\r\n",
+      "controllerScript" : "var myChart;\nvar myBarChart;\nvar maxValue = [0,0,0,0];\nvar maxTime = ['','','',''];\nself.onInit = function() {\n    console.log('Default Subscription:', self.ctx.defaultSubscription);\n    console.log('setting Schame', self.ctx.settings);\n    // maxValue[0] = self.ctx.defaultSubscription.data[3]?.data[0]?.[1];\n    self.drawChart();\n    self.drawBarChart();\n}\n\nself.onDataUpdated = function() {\n    console.log('onDataUpdated',self.ctx.defaultSubscription);\n    if (self.ctx.defaultSubscription.data[3]?.data[0]?.[1] != 'Not supported!'){\n        if ((self.ctx.$scope.max01 != self.ctx.defaultSubscription.data[3]?.data[0]?.[1]) | !self.ctx.$scope.max01){\n            self.ctx.$scope.max01  = self.ctx.defaultSubscription.data[3]?.data[0]?.[1];\n            self.ctx.$scope.maxTime01 = self.ctx.defaultSubscription.data[3]?.data[0]?.[0];\n            // maxValue[0] = self.ctx.$scope.max01;\n            console.log('maxValue[0]',maxValue[0],self.ctx.$scope.max01,self.ctx.defaultSubscription.data[3]?.data[0]?.[1]);\n        }\n    } else{\n        if ((self.ctx.$scope.max01 < self.ctx.defaultSubscription.data[0]?.data[0]?.[1]) || !self.ctx.$scope.max01 ){\n            self.ctx.$scope.max01  = self.ctx.defaultSubscription.data[0]?.data[0]?.[1];\n            self.ctx.$scope.maxTime01 = new Date();\n            // maxValue[0] = self.ctx.$scope.max01;\n            console.log('maxValue[0]',maxValue[0],self.ctx.$scope.max01,self.ctx.defaultSubscription.data[3]?.data[0]?.[1]);\n        }\n    }\n    console.log('new Date:',new Date().toLocaleString());\n    \n    self.ctx.detectChanges();\n}\n\nself.onResize = function() {\n  myChart.resize();\n  myBarChart.resize();\n}\n\nself.onDestroy = function() {\n}\nself.typeParameters = function() {\n  return {\n    //   maxDatasources: 1, //Maximum number of datasources 1\n    //   singleEntity: true, //Allow only one entity\n      previewWidth: '850px', //Default size of preview X axis \n      previewHeight: '650px', //Default size of preview Y axis \n    //   embedTitlePanel: true, //Hided title panel\n  };\n};\n\nself.drawChart = function(){\n    var chartDom = document.getElementById('myChart');\n        myChart = echarts.init(chartDom);\n    var option;\n    \n    let gaugeData = [\n      {\n        value: 20,\n        unit: self.ctx.defaultSubscription?.data[0]?.dataKey?.units || 'kW',\n        name: self.ctx.defaultSubscription?.data[0]?.dataKey?.label ||'Power',\n        itemStyle:{\n            // opacity:0.8,\n            color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [\n              {\n                offset: 0,\n                color:self.ctx.settings?.k01?.gradient?.gradient[0] || 'rgb(255, 0, 135)'\n              },\n              {\n                offset: 1,\n                color: self.ctx.settings?.k01?.gradient?.gradient[1] || 'rgb(135, 0, 157)'\n              }\n            ])\n        },\n        title: {\n          offsetCenter: ['0%', '-45%']\n        },\n        detail: {\n            // valueAnimation: true,\n            offsetCenter: ['0%', '-30%'],\n            formatter: function(value) {\n                const unit = self.ctx.defaultSubscription?.datasources[0]?.dataKeys[0]?.units || '';\n                return value + ' ' + unit; \n            },\n          color: self.ctx.settings?.k01_1 || '#fff',\n          fontSize: self.ctx.settings?.k01_2?.size || 14,\n          fontWeight: self.ctx.settings?.k01_2?.weight || 'normal',\n          fontFamily: self.ctx.settings?.k01_2?.family || \"Roboto\",\n          fontStyle: self.ctx.settings?.k01_2?.style || \"normal\"\n        }\n      },\n      {\n        value: 40,\n        unit: self.ctx.defaultSubscription?.data[0]?.dataKey?.units || 'A',\n        name: self.ctx.defaultSubscription?.data[1]?.dataKey?.label ||'Current',\n        itemStyle:{\n            color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [\n              {\n                offset: 0,\n                color:self.ctx.settings?.k02?.gradient?.gradient[0] || 'rgb(0, 221, 255)'\n              },\n              {\n                offset: 1,\n                color:self.ctx.settings?.k02?.gradient?.gradient[1] || 'rgb(77, 119, 255)'\n              }\n            ])\n        },\n        title: {\n          offsetCenter: ['0%', '-5%']\n        },\n        detail: {\n        //   valueAnimation: true,\n          offsetCenter: ['0%', '10%'],\n            formatter: function(value) {\n                const unit = self.ctx.defaultSubscription?.datasources[0]?.dataKeys[1]?.units || '';\n                return value + ' ' + unit; \n              },\n          color: self.ctx.settings?.k02_1 || '#fff',\n          fontSize: self.ctx.settings?.k02_2?.size || 14,\n          fontWeight: self.ctx.settings?.k02_2?.weight || 'normal',\n          fontFamily: self.ctx.settings?.k02_2?.family || \"Roboto\",\n          fontStyle: self.ctx.settings?.k02_2?.style || \"normal\"\n        }\n      },\n      {\n        value: 60,\n        unit: self.ctx.defaultSubscription?.data[0]?.dataKey?.units || '°C',\n        name: self.ctx.defaultSubscription?.data[0]?.dataKey?.label || 'Temp',\n        \n        itemStyle:{\n            color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [\n              {\n                offset: 0,\n                color:self.ctx.settings?.k03?.gradient?.gradient[0] || 'rgb(128, 255, 165)'\n              },\n              {\n                offset: 1,\n                color:self.ctx.settings?.k03?.gradient?.gradient[1] || 'rgb(1, 191, 236)'\n              }\n            ])\n        },\n        title: {\n          offsetCenter: ['0%', '30%']\n        },\n        detail: {\n            offsetCenter: ['0%', '45%'],\n            formatter: function(value) {\n                const unit = self.ctx.defaultSubscription?.datasources[0]?.dataKeys[2]?.units || '';\n                return value + ' ' + unit; \n              },\n          color: self.ctx.settings?.k03_1 || '#fff',\n          fontSize: self.ctx.settings?.k03_2?.size || 14,\n          fontWeight: self.ctx.settings?.k03_2?.weight || 'normal',\n          fontFamily: self.ctx.settings?.k03_2?.family || \"Roboto\",\n          fontStyle: self.ctx.settings?.k03_2?.style || \"normal\"\n        }\n      }\n    ];\n    option = {\n        emphasis: {\n          disabled: false,\n          itemStyle: {\n            shadowBlur: 10,\n            // opacity: 0.8\n          }\n        },\n        tooltip:{\n          trigger: 'item',\n          formatter: (params) =>{\n              const match = gaugeData.find(item => item.name === params.name);\n                const unit = match?.unit || ''; // fallback nếu không có\n              return `${params.marker} ${params.name}: <b>${params.value}</b>(${unit})`;\n          }\n        },\n      series: [\n        {\n          type: 'gauge',\n          startAngle: self.ctx.settings?.startAngle || -180,\n          endAngle: self.ctx.settings?.endAngle || 180,\n          max: self.ctx.settings?.maxValue || 1000,\n          pointer: {\n            show: false\n          },\n          progress: {\n            show: true,\n            overlap: false,\n            roundCap: true,\n            clip: true,\n          },\n          axisLine: {\n            lineStyle: {\n              width: '50'\n            }\n          },\n          axisLabel: {\n            show: false,\n            distance: 50\n          },\n          data: gaugeData,\n          title: {\n              color: self.ctx.settings?.k0_1 || '#333',\n              fontSize: self.ctx.settings?.k0_2?.size || 12,\n              fontWeight: self.ctx.settings?.k0_2?.weight || 'normal',\n              fontFamily: self.ctx.settings?.k0_2?.family || \"Roboto\",\n              fontStyle: self.ctx.settings?.k0_2?.style || \"normal\"\n            },\n          detail: {\n            valueAnimation: true,\n            width: '60',\n            height: '15',\n            borderColor: 'inherit',\n            backgroundColor:'inherit',\n            borderRadius: 20,\n            borderWidth: 1\n          }\n        }\n      ]\n    };\n    setInterval(function () {\n      gaugeData[0].value = +(Math.random() * 1000).toFixed(2);\n      gaugeData[1].value = +(Math.random() * 100).toFixed(2);\n      gaugeData[2].value = +(Math.random() * 500).toFixed(2);\n    //   if (self.ctx.defaultSubscription.data[3]?.data[0]?.[1] != \"Not supported!\"){\n    //       self.ctx.$scope.max01 = self.ctx.defaultSubscription.data[3]?.data[0]?.[1];\n    //       self.ctx.$scope.maxTime01 = new Date().toLocaleString();\n    //   }\n    //   if (self.ctx.defaultSubscription.data[4]?.data[0]?.[1] != \"Not supported!\"){\n    //       self.ctx.$scope.max02 = self.ctx.defaultSubscription.data[4]?.data[0]?.[1];\n    //   }if (self.ctx.defaultSubscription.data[5]?.data[0]?.[1] != \"Not supported!\"){\n    //       self.ctx.$scope.max03 = self.ctx.defaultSubscription.data[5]?.data[0]?.[1];\n    //   }\n    //   console.log('self.ctx.$scope.max',self.ctx.defaultSubscription.data);\n      self.ctx.detectChanges();\n      myChart.setOption({\n        series: [\n          {\n            data: gaugeData,\n            pointer: {\n              show: false\n            }\n          }\n        ]\n      });\n    }, 2000);\n    \n    option && myChart.setOption(option);\n    }\nself.drawBarChart = function(){\n    var barChartDom = document.getElementById('myBarChart');\n        myBarChart = echarts.init(barChartDom);\n    var optionBar;\n    optionBar = {\n        emphasis: {\n          disabled: false,\n          itemStyle: {\n            shadowBlur: 20,\n            // opacity: 0.8\n          }\n        },\n      xAxis: {\n          show: false,\n        type: 'value',\n        max: 1000\n      },\n      grid:{\n        top: 0,  \n        bottom: 0,\n        left: 0,\n        right: 0\n      },\n      yAxis: {\n          show: false,\n        type: 'category',\n         data: [ctx.defaultSubscription?.data[6]?.dataKey?.label || 'Speed']\n      },\n      legend: {\n          show: true,\n          orient: 'horizontal',         // hoặc 'vertical'\n          bottom: 'top',                // hoặc 'bottom', '10px', etc.\n          textStyle: {\n            fontSize: 12,\n            color: '#000'\n          },\n          data: ['Min', 'Actual', 'Max']  // phải khớp với name của series\n        },\n      series: [\n        {\n          data: [50],\n          type: 'bar',\n          name:'Min',\n          barGap: '-100%',          // ✅ ép chồng lên\n            barCategoryGap: '0%',     // ✅ không để khoảng giữa categories\n          showBackground: true,\n          backgroundStyle: {\n            // color: 'rgba(180, 180, 180, 0.2)'\n          },\n          valueAnimation: true,\n          label:{\n            show: true,\n            position:'insideRight',\n            color: self.ctx.settings?.k03_1 || '#fff',\n              fontSize: self.ctx.settings?.k03_2?.size || 14,\n              fontWeight: self.ctx.settings?.k03_2?.weight || 'normal',\n              fontFamily: self.ctx.settings?.k03_2?.family || \"Roboto\",\n              fontStyle: self.ctx.settings?.k03_2?.style || \"normal\",\n              formatter: (params) =>{\n                    const unit = self.ctx.defaultSubscription?.data[8]?.dataKey?.units || 'rpm'; // fallback nếu không có\n                  return `${params.value} ${unit}`;\n              }\n              \n              \n          },\n          itemStyle:{\n            opacity:1,\n            borderRadius:4,\n            color: new echarts.graphic.LinearGradient(0, 0, 1, 0, [\n              {\n                offset: 0,\n                color:self.ctx.settings?.k03?.gradient?.gradient[0] || 'rgb(128, 255, 165)'\n              },\n              {\n                offset: 1,\n                color:self.ctx.settings?.k03?.gradient?.gradient[1] || 'rgb(1, 191, 236)'\n              }\n            ])\n        },\n        z: 3,\n        },  \n        {\n          data: [120],\n          type: 'bar',\n          name:'Actual',\n          barGap: '-100%',          // ✅ ép chồng lên\n            barCategoryGap: '0%',     // ✅ không để khoảng giữa categories\n          showBackground: true,\n          backgroundStyle: {\n            // color: 'rgba(180, 180, 180, 0.2)'\n          },\n          valueAnimation: true,\n          label:{\n            show: true,\n            position:'insideRight',\n            color: self.ctx.settings?.k01_1 || '#fff',\n              fontSize: self.ctx.settings?.k01_2?.size || 14,\n              fontWeight: self.ctx.settings?.k01_2?.weight || 'normal',\n              fontFamily: self.ctx.settings?.k01_2?.family || \"Roboto\",\n              fontStyle: self.ctx.settings?.k01_2?.style || \"normal\",\n              formatter: (params) =>{\n                    const unit = self.ctx.defaultSubscription?.data[6]?.dataKey?.units || 'rpm'; // fallback nếu không có\n                  return `${params.value} ${unit}`;\n              }\n              \n              \n          },\n          itemStyle:{\n            opacity:0.8,\n            borderRadius:4,\n            color: new echarts.graphic.LinearGradient(0, 0, 1, 0, [\n              {\n                offset: 0,\n                color:self.ctx.settings?.k01?.gradient?.gradient[0] || 'rgb(255, 0, 135)'\n              },\n              {\n                offset: 1,\n                color: self.ctx.settings?.k01?.gradient?.gradient[1] || 'rgb(135, 0, 157)'\n              }\n            ])\n        },\n        z: 2,\n        },\n        {\n          data: [520],\n          type: 'bar',\n          name:'Max',\n          barGap: '-100%',          // ✅ ép chồng lên\n            barCategoryGap: '0%',     // ✅ không để khoảng giữa categories\n          showBackground: true,\n          backgroundStyle: {\n            color: 'rgba(180, 180, 180, 0.2)'\n          },\n          valueAnimation: true,\n          label:{\n            show: true,\n            position:'insideRight',\n            color: self.ctx.settings?.k02_1 || '#fff',\n              fontSize: self.ctx.settings?.k02_2?.size || 14,\n              fontWeight: self.ctx.settings?.k02_2?.weight || 'normal',\n              fontFamily: self.ctx.settings?.k02_2?.family || \"Roboto\",\n              fontStyle: self.ctx.settings?.k02_2?.style || \"normal\",\n              formatter: (params) =>{\n                    const unit = self.ctx.defaultSubscription?.data[7]?.dataKey?.units || 'rpm'; // fallback nếu không có\n                  return `${params.value} ${unit}`;\n              }\n              \n              \n          },\n          itemStyle:{\n            opacity:1,\n            borderRadius:4,\n            color: new echarts.graphic.LinearGradient(0, 0, 1, 0, [\n              {\n                offset: 0,\n                color:self.ctx.settings?.k02?.gradient?.gradient[0] || 'rgb(0, 221, 255)'\n              },\n              {\n                offset: 1,\n                color:self.ctx.settings?.k02?.gradient?.gradient[1] || 'rgb(77, 119, 255)'\n              }\n            ])\n        },\n        z: 1,\n        }\n      ]\n    };\n    var max = 0;\n    var min = 0;\n    setInterval(function () {\n      let data = (Math.random() * 1000).toFixed(2);\n      min = (Math.random() * 1000).toFixed(2);\n      \n      if (max < data ){\n          max = data;\n      }\n      \n      if (min > data){\n          min = data/2;\n      }else if (min == data){\n          min = data/2;\n      }\n      self.ctx.detectChanges();\n      myBarChart.setOption({\n        series: [\n           {\n            data: [min]\n          }, \n          {\n            data: [data]\n          },\n          {\n            data: [max]\n          }\n        ]\n      });\n    }, 2000);\n    \n    optionBar && myBarChart.setOption(optionBar);\n}",
+      "settingsForm" : [ {
+        "id" : "k01",
+        "name" : "Key 01",
+        "hint" : "Select color for Key 01",
+        "group" : "Background Color",
+        "type" : "color_settings",
+        "default" : {
+          "type" : "gradient",
+          "color" : "#000",
+          "gradient" : {
+            "advancedMode" : false,
+            "gradient" : [ "rgb(255, 0, 135)", "rgb(135, 0, 157)" ],
+            "gradientAdvanced" : [ {
+              "source" : {
+                "type" : "constant"
+              },
+              "color" : "rgba(0, 255, 0, 1)"
+            }, {
+              "source" : {
+                "type" : "constant"
+              },
+              "color" : "rgba(255, 0, 0, 1)"
+            } ],
+            "minValue" : 0,
+            "maxValue" : 100
+          },
+          "rangeList" : {
+            "advancedMode" : false,
+            "range" : [ ],
+            "rangeAdvanced" : [ ]
+          },
+          "colorFunction" : "var temperature = value;\nif (typeof temperature !== undefined) {\n  var percent = (temperature + 60)/120 * 100;\n  return tinycolor.mix('blue', 'red', percent).toHexString();\n}\nreturn 'blue';"
+        },
+        "required" : true,
+        "divider" : false
+      }, {
+        "id" : "k02",
+        "name" : "Key 02",
+        "hint" : "Select color for Key 02",
+        "group" : "Background Color",
+        "type" : "color_settings",
+        "default" : {
+          "type" : "gradient",
+          "color" : "#000",
+          "gradient" : {
+            "advancedMode" : false,
+            "gradient" : [ "rgb(0, 221, 255)", "rgb(77, 119, 255)" ],
+            "gradientAdvanced" : [ {
+              "source" : {
+                "type" : "constant"
+              },
+              "color" : "rgba(0, 255, 0, 1)"
+            }, {
+              "source" : {
+                "type" : "constant"
+              },
+              "color" : "rgba(255, 0, 0, 1)"
+            } ],
+            "minValue" : 0,
+            "maxValue" : 100
+          },
+          "rangeList" : {
+            "advancedMode" : false,
+            "range" : [ ],
+            "rangeAdvanced" : [ ]
+          },
+          "colorFunction" : "var temperature = value;\nif (typeof temperature !== undefined) {\n  var percent = (temperature + 60)/120 * 100;\n  return tinycolor.mix('blue', 'red', percent).toHexString();\n}\nreturn 'blue';"
+        },
+        "required" : true,
+        "divider" : false
+      }, {
+        "id" : "k03",
+        "name" : "Key 03",
+        "hint" : "Select color for Key 03",
+        "group" : "Background Color",
+        "type" : "color_settings",
+        "default" : {
+          "type" : "gradient",
+          "color" : "#000",
+          "gradient" : {
+            "advancedMode" : false,
+            "gradient" : [ "rgb(128, 255, 165)", "rgb(1, 191, 236)" ],
+            "gradientAdvanced" : [ {
+              "source" : {
+                "type" : "constant"
+              },
+              "color" : "rgba(0, 255, 0, 1)"
+            }, {
+              "source" : {
+                "type" : "constant"
+              },
+              "color" : "rgba(255, 0, 0, 1)"
+            } ],
+            "minValue" : 0,
+            "maxValue" : 100
+          },
+          "rangeList" : {
+            "advancedMode" : false,
+            "range" : [ ],
+            "rangeAdvanced" : [ ]
+          },
+          "colorFunction" : "var temperature = value;\nif (typeof temperature !== undefined) {\n  var percent = (temperature + 60)/120 * 100;\n  return tinycolor.mix('blue', 'red', percent).toHexString();\n}\nreturn 'blue';"
+        },
+        "required" : true,
+        "divider" : false
+      }, {
+        "id" : "k01_1",
+        "name" : "Key 01",
+        "hint" : "Text Color",
+        "group" : "Text Color",
+        "type" : "color",
+        "default" : "#000"
+      }, {
+        "id" : "k02_1",
+        "name" : "Key 02",
+        "hint" : "Text Color",
+        "group" : "Text Color",
+        "type" : "color",
+        "default" : "#000"
+      }, {
+        "id" : "k03_1",
+        "name" : "Key 03",
+        "hint" : "Text Color",
+        "group" : "Text Color",
+        "type" : "color",
+        "default" : "#000"
+      }, {
+        "id" : "k0_1",
+        "name" : "Text Common",
+        "hint" : "Text Color",
+        "group" : "Text Color",
+        "type" : "color",
+        "default" : "#333"
+      }, {
+        "id" : "k01_2",
+        "name" : "Key 01",
+        "hint" : "Text Size",
+        "group" : "Font",
+        "type" : "font",
+        "default" : {
+          "size" : 14,
+          "sizeUnit" : "px",
+          "family" : "Roboto",
+          "weight" : "normal",
+          "style" : "normal"
+        }
+      }, {
+        "id" : "k02_2",
+        "name" : "Key 02",
+        "hint" : "Text Size",
+        "group" : "Font",
+        "type" : "font",
+        "default" : {
+          "size" : 14,
+          "sizeUnit" : "px",
+          "family" : "Roboto",
+          "weight" : "normal",
+          "style" : "normal"
+        }
+      }, {
+        "id" : "k03_2",
+        "name" : "Key 03",
+        "hint" : "Text Size",
+        "group" : "Font",
+        "type" : "font",
+        "default" : {
+          "size" : 14,
+          "sizeUnit" : "px",
+          "family" : "Roboto",
+          "weight" : "normal",
+          "style" : "normal"
+        }
+      }, {
+        "id" : "k0_2",
+        "name" : "Text Common",
+        "hint" : "Text Size",
+        "group" : "Font",
+        "type" : "font",
+        "default" : {
+          "size" : 10,
+          "sizeUnit" : "px",
+          "family" : "Roboto",
+          "weight" : "normal",
+          "style" : "normal"
+        }
+      }, {
+        "id" : "k01_3",
+        "name" : "Key 01",
+        "hint" : "Icon",
+        "group" : "Icon",
+        "type" : "icon",
+        "default" : "bolt"
+      }, {
+        "id" : "k02_3",
+        "name" : "Key 02",
+        "hint" : "Icon",
+        "group" : "Icon",
+        "type" : "icon",
+        "default" : "bolt"
+      }, {
+        "id" : "k03_3",
+        "name" : "Key 03",
+        "hint" : "Icon",
+        "group" : "Icon",
+        "type" : "icon",
+        "default" : "bolt"
+      }, {
+        "id" : "startAngle",
+        "name" : "Start-End Angle & Max Value",
+        "hint" : "Chosse Start & End Angle and Max Vaule",
+        "group" : "Gauge Settings",
+        "type" : "number",
+        "default" : -180,
+        "subLabel" : "Start Angle",
+        "min" : -360,
+        "max" : 360,
+        "step" : 10
+      }, {
+        "id" : "endAngle",
+        "name" : "Start-End Angle & Max Value",
+        "hint" : "Chosse Start & End Angle and Max Vaule",
+        "group" : "Gauge Settings",
+        "type" : "number",
+        "default" : 180,
+        "subLabel" : "End Angle",
+        "min" : -360,
+        "max" : 360,
+        "step" : 10
+      }, {
+        "id" : "maxValue",
+        "name" : "Start-End Angle & Max Value",
+        "hint" : "Chosse Start & End Angle and Max Vaule",
+        "group" : "Gauge Settings",
+        "type" : "number",
+        "default" : 1000,
+        "subLabel" : "Max Value",
+        "min" : 0,
+        "max" : 10000,
+        "step" : 10
+      } ],
+      "dataKeySettingsForm" : [ {
+        "id" : "k01",
+        "name" : "Key 01",
+        "hint" : "Latest Key 01",
+        "group" : "Key",
+        "type" : "text",
+        "default" : "LastestKey01"
+      } ],
+      "hasBasicMode" : true,
+      "defaultConfig" : "{\"datasources\":[{\"type\":\"function\",\"name\":\"function\",\"dataKeys\":[{\"name\":\"f(x)\",\"type\":\"function\",\"label\":\"Random\",\"color\":\"#2196f3\",\"settings\":{},\"_hash\":0.15479322438769105,\"funcBody\":\"var value = prevValue + Math.random() * 100 - 50;\\nvar multiplier = Math.pow(10, 2 || 0);\\nvar value = Math.round(value * multiplier) / multiplier;\\nif (value < -1000) {\\n\\tvalue = -1000;\\n} else if (value > 1000) {\\n\\tvalue = 1000;\\n}\\nreturn value;\"}]}],\"timewindow\":{\"realtime\":{\"timewindowMs\":60000}},\"showTitle\":true,\"backgroundColor\":\"#fff\",\"color\":\"rgba(0, 0, 0, 0.87)\",\"padding\":\"8px\",\"settings\":{},\"title\":\"Attributes card\",\"decimals\":null}"
+    },
+    "externalId" : null,
+    "resources" : null,
+    "id" : {
+      "entityType" : "WIDGET_TYPE",
+      "id" : "666c14c0-6d17-11f0-9fdd-1773801a9358"
+    },
+    "scada" : false,
+    "tags" : null
+  },
+  "relations" : [ ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ ]
+  }
+}

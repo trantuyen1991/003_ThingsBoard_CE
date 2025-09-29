@@ -1,0 +1,22 @@
+{
+  "entityType" : "WIDGETS_BUNDLE",
+  "entity" : {
+    "alias" : "ttc_custom",
+    "description" : null,
+    "externalId" : null,
+    "id" : {
+      "entityType" : "WIDGETS_BUNDLE",
+      "id" : "61a4d6f0-0072-11f0-9aaa-2106783d5239"
+    },
+    "image" : null,
+    "name" : "00TTC_Custom",
+    "order" : null,
+    "scada" : false,
+    "title" : "00TTC_Custom"
+  },
+  "fqns" : [ "ttc_inputfield02", "ttc_control001", "ttc_", "ttc_latestwidget_01", "ttc_latestwidget_02" ],
+  "relations" : [ ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ ]
+  }
+}

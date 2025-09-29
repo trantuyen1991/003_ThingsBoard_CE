@@ -1,0 +1,433 @@
+{
+  "entityType" : "DASHBOARD",
+  "entity" : {
+    "title" : "03_LatestWidget",
+    "image" : null,
+    "mobileHide" : false,
+    "mobileOrder" : null,
+    "configuration" : {
+      "description" : "",
+      "widgets" : {
+        "7213b301-7b1b-35fc-a51f-2f7b42c170e2" : {
+          "typeFullFqn" : "tenant.ttc_latestwidget_01",
+          "type" : "latest",
+          "sizeX" : 7.5,
+          "sizeY" : 3,
+          "config" : {
+            "datasources" : [ {
+              "type" : "device",
+              "name" : "",
+              "deviceId" : "b84fed10-6a02-11f0-8024-cb5fb8512124",
+              "dataKeys" : [ {
+                "name" : "Phase_A",
+                "type" : "timeseries",
+                "label" : "Power",
+                "color" : "#2196f3",
+                "settings" : { },
+                "_hash" : 0.007370177294031444,
+                "aggregationType" : "NONE",
+                "units" : "kW",
+                "decimals" : 2,
+                "funcBody" : null,
+                "usePostProcessing" : null,
+                "postFuncBody" : null
+              }, {
+                "name" : "Phase_B",
+                "type" : "timeseries",
+                "label" : "Temp",
+                "color" : "#4caf50",
+                "settings" : { },
+                "_hash" : 0.046822406035143205,
+                "aggregationType" : "NONE",
+                "units" : "°C",
+                "decimals" : 2,
+                "funcBody" : null,
+                "usePostProcessing" : null,
+                "postFuncBody" : null
+              }, {
+                "name" : "Phase_C",
+                "type" : "timeseries",
+                "label" : "Current",
+                "color" : "#f44336",
+                "settings" : { },
+                "_hash" : 0.6864691551963548,
+                "aggregationType" : "NONE",
+                "units" : "A",
+                "decimals" : 2,
+                "funcBody" : null,
+                "usePostProcessing" : null,
+                "postFuncBody" : null
+              }, {
+                "name" : "Phase_A",
+                "type" : "timeseries",
+                "label" : "Max Phase_A",
+                "color" : "#ffc107",
+                "settings" : { },
+                "_hash" : 0.79137270843745,
+                "aggregationType" : "MAX",
+                "units" : null,
+                "decimals" : null,
+                "funcBody" : null,
+                "usePostProcessing" : null,
+                "postFuncBody" : null,
+                "comparisonEnabled" : null
+              }, {
+                "name" : "Phase_B",
+                "type" : "timeseries",
+                "label" : "Max Phase_B",
+                "color" : "#607d8b",
+                "settings" : { },
+                "_hash" : 0.7551989129271026,
+                "aggregationType" : "MAX",
+                "units" : null,
+                "decimals" : null,
+                "funcBody" : null,
+                "usePostProcessing" : null,
+                "postFuncBody" : null,
+                "comparisonEnabled" : null
+              }, {
+                "name" : "Phase_C",
+                "type" : "timeseries",
+                "label" : "Max Phase_C",
+                "color" : "#9c27b0",
+                "settings" : { },
+                "_hash" : 0.9908224299531245,
+                "aggregationType" : "MAX",
+                "units" : null,
+                "decimals" : null,
+                "funcBody" : null,
+                "usePostProcessing" : null,
+                "postFuncBody" : null,
+                "comparisonEnabled" : null
+              }, {
+                "name" : "Phase_A",
+                "type" : "timeseries",
+                "label" : "Speed",
+                "color" : "#8bc34a",
+                "settings" : { },
+                "_hash" : 0.535442535230704,
+                "aggregationType" : "NONE",
+                "units" : "RPM",
+                "decimals" : 2,
+                "funcBody" : null,
+                "usePostProcessing" : null,
+                "postFuncBody" : null
+              }, {
+                "name" : "Phase_A",
+                "type" : "timeseries",
+                "label" : "Machine Speed",
+                "color" : "#3f51b5",
+                "settings" : { },
+                "_hash" : 0.9385447791545802,
+                "aggregationType" : "MAX",
+                "units" : "RPM",
+                "decimals" : 2,
+                "funcBody" : null,
+                "usePostProcessing" : null,
+                "postFuncBody" : null,
+                "comparisonEnabled" : null
+              }, {
+                "name" : "Phase_A",
+                "type" : "timeseries",
+                "label" : "Speed",
+                "color" : "#e91e63",
+                "settings" : { },
+                "_hash" : 0.7166788971490384,
+                "aggregationType" : "MIN",
+                "units" : "RPM",
+                "decimals" : 2,
+                "funcBody" : null,
+                "usePostProcessing" : null,
+                "postFuncBody" : null,
+                "comparisonEnabled" : null
+              } ],
+              "alarmFilterConfig" : {
+                "statusList" : [ "ACTIVE" ]
+              }
+            } ],
+            "timewindow" : {
+              "displayValue" : "",
+              "selectedTab" : 0,
+              "realtime" : {
+                "realtimeType" : 1,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "history" : {
+                "historyType" : 0,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "fixedTimewindow" : {
+                  "startTimeMs" : 1754299451219,
+                  "endTimeMs" : 1754385851219
+                },
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideFixedInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "aggregation" : {
+                "type" : "AVG",
+                "limit" : 25000
+              }
+            },
+            "showTitle" : true,
+            "backgroundColor" : "#FFFFFF",
+            "color" : "rgba(0, 0, 0, 0.87)",
+            "padding" : "8px",
+            "settings" : {
+              "k01" : {
+                "type" : "gradient",
+                "color" : "#000",
+                "gradient" : {
+                  "advancedMode" : false,
+                  "gradient" : [ "rgb(248, 9, 135)", "rgb(136, 4, 158)" ],
+                  "gradientAdvanced" : [ {
+                    "source" : {
+                      "type" : "constant"
+                    },
+                    "color" : "rgba(0, 255, 0, 1)"
+                  }, {
+                    "source" : {
+                      "type" : "constant"
+                    },
+                    "color" : "rgba(255, 0, 0, 1)"
+                  } ],
+                  "minValue" : 0,
+                  "maxValue" : 100
+                },
+                "rangeList" : {
+                  "advancedMode" : false,
+                  "range" : [ ],
+                  "rangeAdvanced" : [ ]
+                },
+                "colorFunction" : "var temperature = value;\nif (typeof temperature !== undefined) {\n  var percent = (temperature + 60)/120 * 100;\n  return tinycolor.mix('blue', 'red', percent).toHexString();\n}\nreturn 'blue';"
+              },
+              "k02" : {
+                "type" : "gradient",
+                "color" : "#000",
+                "gradient" : {
+                  "advancedMode" : false,
+                  "gradient" : [ "rgb(0, 221, 255)", "rgb(77, 119, 255)" ],
+                  "gradientAdvanced" : [ {
+                    "source" : {
+                      "type" : "constant"
+                    },
+                    "color" : "rgba(0, 255, 0, 1)"
+                  }, {
+                    "source" : {
+                      "type" : "constant"
+                    },
+                    "color" : "rgba(255, 0, 0, 1)"
+                  } ],
+                  "minValue" : 0,
+                  "maxValue" : 100
+                },
+                "rangeList" : {
+                  "advancedMode" : false,
+                  "range" : [ ],
+                  "rangeAdvanced" : [ ]
+                },
+                "colorFunction" : "var temperature = value;\nif (typeof temperature !== undefined) {\n  var percent = (temperature + 60)/120 * 100;\n  return tinycolor.mix('blue', 'red', percent).toHexString();\n}\nreturn 'blue';"
+              },
+              "k03" : {
+                "type" : "gradient",
+                "color" : "#000",
+                "gradient" : {
+                  "advancedMode" : false,
+                  "gradient" : [ "rgb(255, 191, 0)", "rgb(224, 62, 76)" ],
+                  "gradientAdvanced" : [ {
+                    "source" : {
+                      "type" : "constant"
+                    },
+                    "color" : "rgba(0, 255, 0, 1)"
+                  }, {
+                    "source" : {
+                      "type" : "constant"
+                    },
+                    "color" : "rgba(255, 0, 0, 1)"
+                  } ],
+                  "minValue" : 0,
+                  "maxValue" : 100
+                },
+                "rangeList" : {
+                  "advancedMode" : false,
+                  "range" : [ ],
+                  "rangeAdvanced" : [ ]
+                },
+                "colorFunction" : "var temperature = value;\nif (typeof temperature !== undefined) {\n  var percent = (temperature + 60)/120 * 100;\n  return tinycolor.mix('blue', 'red', percent).toHexString();\n}\nreturn 'blue';"
+              },
+              "k01_1" : "#FFFFFF",
+              "k02_1" : "#FFFFFF",
+              "k03_1" : "#FFFFFF",
+              "k0_1" : "#4F4F4F",
+              "k01_2" : {
+                "size" : 14,
+                "sizeUnit" : "px",
+                "family" : "Roboto",
+                "weight" : "normal",
+                "style" : "normal"
+              },
+              "k02_2" : {
+                "size" : 14,
+                "sizeUnit" : "px",
+                "family" : "Roboto",
+                "weight" : "normal",
+                "style" : "normal"
+              },
+              "k03_2" : {
+                "size" : 14,
+                "sizeUnit" : "px",
+                "family" : "Roboto",
+                "weight" : "normal",
+                "style" : "normal"
+              },
+              "k0_2" : {
+                "size" : 12,
+                "sizeUnit" : "px",
+                "family" : "Roboto",
+                "weight" : "normal",
+                "style" : "normal"
+              },
+              "k01_3" : "person",
+              "k02_3" : "thermostat",
+              "k03_3" : "show_chart",
+              "startAngle" : -135,
+              "endAngle" : -45,
+              "maxValue" : 500
+            },
+            "title" : "BLOWER:01",
+            "decimals" : null,
+            "useDashboardTimewindow" : true,
+            "displayTimewindow" : true,
+            "showTitleIcon" : false,
+            "titleTooltip" : "",
+            "dropShadow" : true,
+            "enableFullscreen" : true,
+            "borderRadius" : "10px",
+            "widgetStyle" : { },
+            "widgetCss" : "",
+            "titleStyle" : {
+              "fontSize" : "16px",
+              "fontWeight" : 400
+            },
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : "",
+            "configMode" : "advanced",
+            "titleFont" : {
+              "size" : 16,
+              "sizeUnit" : "px",
+              "family" : "Roboto",
+              "weight" : null,
+              "style" : null
+            }
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "7213b301-7b1b-35fc-a51f-2f7b42c170e2"
+        }
+      },
+      "states" : {
+        "default" : {
+          "name" : "03_LatestWidget",
+          "root" : true,
+          "layouts" : {
+            "main" : {
+              "widgets" : {
+                "7213b301-7b1b-35fc-a51f-2f7b42c170e2" : {
+                  "sizeX" : 7,
+                  "sizeY" : 9,
+                  "row" : 0,
+                  "col" : 0,
+                  "resizable" : true,
+                  "mobileHeight" : 8
+                }
+              },
+              "gridSettings" : {
+                "layoutType" : "default",
+                "backgroundColor" : "#eeeeee",
+                "columns" : 24,
+                "margin" : 10,
+                "outerMargin" : true,
+                "backgroundSizeMode" : "100%",
+                "minColumns" : 24,
+                "viewFormat" : "grid",
+                "autoFillHeight" : false,
+                "rowHeight" : 70,
+                "backgroundImageUrl" : "tb-image;/api/images/tenant/office-room.jpg",
+                "mobileAutoFillHeight" : true,
+                "mobileRowHeight" : 70
+              }
+            }
+          }
+        }
+      },
+      "entityAliases" : { },
+      "filters" : { },
+      "timewindow" : {
+        "hideAggregation" : false,
+        "hideAggInterval" : false,
+        "hideTimezone" : false,
+        "selectedTab" : 0,
+        "realtime" : {
+          "realtimeType" : 1,
+          "interval" : 1000,
+          "timewindowMs" : 36000000,
+          "quickInterval" : "CURRENT_HOUR",
+          "hideInterval" : false,
+          "hideLastInterval" : false,
+          "hideQuickInterval" : false
+        },
+        "history" : {
+          "historyType" : 0,
+          "interval" : 1000,
+          "timewindowMs" : 60000,
+          "fixedTimewindow" : null,
+          "quickInterval" : "CURRENT_DAY",
+          "hideInterval" : false,
+          "hideLastInterval" : false,
+          "hideFixedInterval" : false,
+          "hideQuickInterval" : false
+        },
+        "aggregation" : {
+          "type" : "NONE",
+          "limit" : 50000
+        },
+        "timezone" : null
+      },
+      "settings" : {
+        "stateControllerId" : "entity",
+        "showTitle" : false,
+        "showDashboardsSelect" : false,
+        "showEntitiesSelect" : false,
+        "showDashboardTimewindow" : true,
+        "showDashboardExport" : true,
+        "toolbarAlwaysOpen" : false,
+        "titleColor" : "rgba(0,0,0,0.870588)",
+        "showDashboardLogo" : false,
+        "dashboardLogoUrl" : null,
+        "hideToolbar" : false,
+        "showFilters" : true,
+        "showUpdateDashboardImage" : true,
+        "dashboardCss" : ""
+      }
+    },
+    "name" : "03_LatestWidget",
+    "resources" : null,
+    "assignedCustomers" : null,
+    "externalId" : null,
+    "id" : {
+      "entityType" : "DASHBOARD",
+      "id" : "cbb8e8f0-6d5b-11f0-b208-ad2770de823e"
+    }
+  },
+  "relations" : [ ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ ]
+  }
+}
